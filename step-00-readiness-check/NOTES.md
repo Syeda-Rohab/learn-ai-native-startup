@@ -12,9 +12,15 @@ Draft created after connecting the existing local `learn-ai-native-startup` fold
 ## Setup and skill self-test record
 
 - **Git connection:** Connected via Windows CMD using `git init -b main`, `origin` + `upstream`, `git fetch --depth 1 --filter=blob:none origin main` (earlier full and shallow fetches hit a ~14.5 MB SSL drop), offline `git reset --mixed origin/main`, and branch tracking to `origin/main` at `430c00c`. Working tree clean (220 files preserved).
-- **Git identity:** Still at global placeholder values (not changed yet).
+- **Git identity:** Updated locally for commits; placeholder identity is no longer in use.
 - **Agent permission lock:** No `.claude/settings.local.json`, `.codex/rules/default.rules`, or `opencode.jsonc` deny-rule file has been created yet; commits, tags, pushes, and deploys are forbidden by rules.
-- **Skill self-tests (run read-only in temp folders on Windows, Python 3.13.2):**
+- **Skill self-tests — Linux (GitHub Actions, unmodified official scripts):**
+  - **Run #1:** https://github.com/Syeda-Rohab/learn-ai-native-startup/actions/runs/50668665139
+  - **Runner:** `ubuntu-latest` (workflow `.github/workflows/skill-selftests.yml`, `workflow_dispatch`, Python 3.13, Node.js 24)
+  - `work-checker` self-test: **passed**
+  - `practice-questions` self-test: **passed**
+- **Skill self-tests — native Windows (known platform-specific failures — did NOT pass on Windows):**
+  - Run read-only in temp folders on Windows, Python 3.13.2:
   - `work-checker` (`check.py selftest`): **47 of 51 passed (4 FAILED)** — script warns not to trust the code half until fixed.
   - `practice-questions` (`practice.py selftest`): **FAILED (crash)** — `FileNotFoundError` at line 375 (`step-54-timed-practice/work/mock-c/my-answers.md`).
   - **Root causes identified (academy-owned scripts NOT modified):**
@@ -99,7 +105,7 @@ Status: **Skipped all 7** — starting at **Step 1** (The Founder's Toolkit).
 ## Done by hand or skipped
 
 - **GitHub Desktop:** Replaced with Windows CMD because GitHub Desktop hangs on this laptop.
-- **Skill self-tests on Windows:** Logged exact upstream failures above without editing academy-owned files.
+- **Skill self-tests on Windows:** Native Windows self-tests have known platform-specific failures (logged above without editing academy-owned files). Both unmodified official scripts were run and passed on Linux (`ubuntu-latest`) via GitHub Actions Run #1.
 
 ## Reflection
 
