@@ -1,0 +1,27 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "permission": {
+    "bash": {
+      "*": "ask",
+      "git status": "allow",
+      "git status *": "allow",
+      "git diff": "allow",
+      "git diff *": "allow",
+      "git commit": "deny",
+      "git commit *": "deny",
+      "git tag": "deny",
+      "git tag *": "deny",
+      "git push": "deny",
+      "git push *": "deny",
+      "git * commit": "deny",
+      "git * commit *": "deny",
+      "git * tag": "deny",
+      "git * tag *": "deny",
+      "git * push": "deny",
+      "git * push *": "deny",
+      "*git commit*": "deny",
+      "*git tag*": "deny",
+      "*git push*": "deny"
+    }
+  }
+}
