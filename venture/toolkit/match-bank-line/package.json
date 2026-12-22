@@ -1,0 +1,14 @@
+{
+  "name": "ledger-desk-match-bank-line",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Step 3 spec-first bank-line matching function for Ledger Desk (strict TypeScript, Node 24 built-in node:test, zero installs, $0).",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test match.test.ts"
+  }
+}
