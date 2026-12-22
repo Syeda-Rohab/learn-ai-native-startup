@@ -1,0 +1,22 @@
+{
+  "name": "ledger-desk-cloud-afternoon",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Step 5 local scaffold for Ledger Desk toolkit Worker, Durable Object, and Neon RLS migration ($0 offline-first; live deploy deferred until accounts/auth are approved).",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/worker.test.ts",
+    "test:rls:live": "node --experimental-strip-types scripts/run-live-rls-test.ts",
+    "build:dry-run": "npx wrangler deploy --dry-run"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}

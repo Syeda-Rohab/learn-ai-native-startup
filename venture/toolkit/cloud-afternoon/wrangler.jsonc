@@ -1,0 +1,19 @@
+{
+  "name": "ledger-desk-toolkit",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-22",
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "COMPANY_COUNTERS",
+        "class_name": "CompanyCounter"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["CompanyCounter"]
+    }
+  ]
+}
