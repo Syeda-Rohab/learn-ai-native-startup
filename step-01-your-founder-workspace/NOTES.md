@@ -105,6 +105,12 @@ Missed: 4 (Domain 1, 1.1, re-read Key concepts), 9 (Domain 1, 1.1, re-read Key c
 
 *(Scored with `practice.py score` against the official academy key: **9 of 11, 82%**. ChatGPT had reported 10/11, but the official key for Q4 is **C, D** rather than **B, C** — a choose-two question requires both letters and only those. The Step 1 checklist text says "ten", while `step-01-your-founder-workspace/README.md` contains 11 questions; all 11 were completed. Practice scores are not graded.)*
 
+**Follow-up review (2026-12-22):**
+- Q4 retry: C, D — Correct.
+- Q9 retry: C — Correct.
+- Retry result: 2/2 correct.
+- Both missed concepts were reviewed and answered correctly.
+
 ## Reflection
 
 - **What I learned:** I am learning something new throughout this process, including writing better prompts, running commands in CMD, troubleshooting errors, pushing fixes to GitHub, and running tests and verification checks. I expect to learn much more as I progress through the next steps.
