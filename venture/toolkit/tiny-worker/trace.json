@@ -1,0 +1,44 @@
+{
+  "mode": "recorded_fixture_not_live",
+  "venture": "Ledger Desk (working name)",
+  "task": "Suggest a category for the synthetic e-commerce transaction 'SWIFT COURIER COD FEE 1,250.00 DR' and say why.",
+  "model": "recorded-fixture/ledger-desk-demo",
+  "caps": {
+    "maxTurns": 5,
+    "maxCostUsd": 0.05
+  },
+  "stopReason": "completed",
+  "totalTurns": 2,
+  "totalInputTokens": 1200,
+  "totalOutputTokens": 157,
+  "totalCostUsd": 0.005955,
+  "entries": [
+    {
+      "turn": 1,
+      "model": "recorded-fixture/ledger-desk-demo",
+      "inputTokens": 420,
+      "outputTokens": 65,
+      "costUsd": 0.002235,
+      "durationMs": 0,
+      "modelStopReason": "tool_use",
+      "toolRequested": "lookupCategories",
+      "toolInput": {
+        "business_type": "ecommerce_clothing"
+      },
+      "toolResultSummary": "Returned 8 synthetic categories for 'ecommerce_clothing'."
+    },
+    {
+      "turn": 2,
+      "model": "recorded-fixture/ledger-desk-demo",
+      "inputTokens": 780,
+      "outputTokens": 92,
+      "costUsd": 0.00372,
+      "durationMs": 0,
+      "modelStopReason": "end_turn",
+      "toolRequested": null,
+      "toolInput": null,
+      "toolResultSummary": null
+    }
+  ],
+  "finalAnswer": "Suggested category: 5100 Courier & COD Fees (expense). Reason: 'SWIFT COURIER COD FEE 1,250.00 DR' is a debit for a courier COD handling fee, which matches account 5100 in the synthetic ecommerce_clothing chart of accounts. Draft suggestion only — a qualified accountant must confirm final accounting rules."
+}

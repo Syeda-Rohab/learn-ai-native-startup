@@ -1,0 +1,15 @@
+{
+  "name": "ledger-desk-tiny-worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Step 2 tiny AI Worker for Ledger Desk (strict TypeScript, Node 24, offline recorded-fixture tests, $0 budget).",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/agent-loop.test.ts",
+    "demo:offline": "node --experimental-strip-types src/run-fixture.ts"
+  }
+}

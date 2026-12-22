@@ -1,0 +1,28 @@
+{
+  "model": "recorded-fixture/ledger-desk-demo",
+  "pricing": {
+    "inputPerMillionUsd": 3.0,
+    "outputPerMillionUsd": 15.0
+  },
+  "responses": [
+    {
+      "stopReason": "tool_use",
+      "text": "I need the business's chart of accounts before suggesting a category.",
+      "toolUse": {
+        "id": "toolu_fixture_01",
+        "name": "lookupCategories",
+        "input": {
+          "business_type": "ecommerce_clothing"
+        }
+      },
+      "inputTokens": 420,
+      "outputTokens": 65
+    },
+    {
+      "stopReason": "end_turn",
+      "text": "Suggested category: 5100 Courier & COD Fees (expense). Reason: 'SWIFT COURIER COD FEE 1,250.00 DR' is a debit for a courier COD handling fee, which matches account 5100 in the synthetic ecommerce_clothing chart of accounts. Draft suggestion only — a qualified accountant must confirm final accounting rules.",
+      "inputTokens": 780,
+      "outputTokens": 92
+    }
+  ]
+}

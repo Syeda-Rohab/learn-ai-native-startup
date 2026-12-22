@@ -1,0 +1,22 @@
+{
+  "model": "recorded-fixture/expensive-run",
+  "pricing": {
+    "inputPerMillionUsd": 3.0,
+    "outputPerMillionUsd": 15.0
+  },
+  "responses": [
+    {
+      "stopReason": "tool_use",
+      "text": "High-token synthetic call to test the $0.05 dollar cap.",
+      "toolUse": {
+        "id": "toolu_expensive_01",
+        "name": "lookupCategories",
+        "input": {
+          "business_type": "ecommerce_clothing"
+        }
+      },
+      "inputTokens": 12000,
+      "outputTokens": 1500
+    }
+  ]
+}

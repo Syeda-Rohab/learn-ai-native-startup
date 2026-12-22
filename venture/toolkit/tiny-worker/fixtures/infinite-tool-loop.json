@@ -1,0 +1,22 @@
+{
+  "model": "recorded-fixture/infinite-tool-loop",
+  "pricing": {
+    "inputPerMillionUsd": 3.0,
+    "outputPerMillionUsd": 15.0
+  },
+  "responses": [
+    {
+      "stopReason": "tool_use",
+      "text": "Calling lookupCategories again because the synthetic fixture never stops.",
+      "toolUse": {
+        "id": "toolu_loop_repeat",
+        "name": "lookupCategories",
+        "input": {
+          "business_type": "ecommerce_clothing"
+        }
+      },
+      "inputTokens": 300,
+      "outputTokens": 40
+    }
+  ]
+}
