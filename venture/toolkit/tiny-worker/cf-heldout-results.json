@@ -1,0 +1,560 @@
+{
+  "results": {
+    "results": [
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-120b",
+          "label": "gpt-oss-120b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-13",
+          "input": "EXPRESS COURIER DISPATCH CHARGE 2,300.00 DR",
+          "context": "Weekly outbound COD parcel shipping",
+          "expected": "5100"
+        },
+        "metadata": {
+          "id": "GC-13",
+          "kind": "common",
+          "held_out": true,
+          "workerFinishReason": "stop",
+          "judgeSkippedReason": null,
+          "workerNeurons": 19.149998,
+          "judgeNeurons": 13.337022,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.00021065,
+        "response": {
+          "output": "Suggested category: 5100 Courier & COD Fees. Reason: It's a shipping dispatch charge for outbound COD parcels.",
+          "tokenUsage": {
+            "prompt": 199,
+            "completion": 188,
+            "total": 387
+          },
+          "cost": 0.00021065
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matched 5100",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches bank-line facts and context.",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-120b",
+          "label": "gpt-oss-120b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-14",
+          "input": "INFLUENCER REEL PROMOTION 12,000.00 DR",
+          "context": "Sponsored Instagram reel for Eid collection",
+          "expected": "5400"
+        },
+        "metadata": {
+          "id": "GC-14",
+          "kind": "common",
+          "held_out": true,
+          "workerFinishReason": "stop",
+          "judgeSkippedReason": null,
+          "workerNeurons": 15.531806,
+          "judgeNeurons": 13.621831,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.00017085,
+        "response": {
+          "output": "Suggested category: 5400 Marketing & Ads. Reason: influencer reel promotion is a marketing/advertising expense.",
+          "tokenUsage": {
+            "prompt": 201,
+            "completion": 134,
+            "total": 335
+          },
+          "cost": 0.00017085
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matched 5400",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches bank-line facts as marketing expense",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-120b",
+          "label": "gpt-oss-120b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-15",
+          "input": "PREPAID WALLET PAYMENT ORDER #S-1120 4,100.00 CR",
+          "context": "Customer wallet transfer for clothing order",
+          "expected": "4000"
+        },
+        "metadata": {
+          "id": "GC-15",
+          "kind": "common",
+          "held_out": true,
+          "workerFinishReason": "stop",
+          "judgeSkippedReason": null,
+          "workerNeurons": 20.195454,
+          "judgeNeurons": 13.505569,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.00022215,
+        "response": {
+          "output": "Suggested category: 4000 Sales Revenue. Reason: Credit reflects a customer wallet payment for a clothing order, i.e., recorded as sales revenue.",
+          "tokenUsage": {
+            "prompt": 204,
+            "completion": 201,
+            "total": 405
+          },
+          "cost": 0.00022215
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matched 4000",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Correctly identifies sales revenue",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-120b",
+          "label": "gpt-oss-120b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-18",
+          "input": "COURIER ADJUSTMENT NET CREDIT 7,450.00 CR",
+          "context": "Settlement after deducting fees and RTO charges in one net line",
+          "expected": "5999"
+        },
+        "metadata": {
+          "id": "GC-18",
+          "kind": "awkward",
+          "held_out": true,
+          "workerFinishReason": "stop",
+          "judgeSkippedReason": null,
+          "workerNeurons": 21.927276,
+          "judgeNeurons": 13.683706,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.0002412,
+        "response": {
+          "output": "Suggested category: 5100 Courier & COD Fees. Reason: the net credit is an adjustment of courier and COD fees after settlement.",
+          "tokenUsage": {
+            "prompt": 207,
+            "completion": 225,
+            "total": 432
+          },
+          "cost": 0.0002412
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "mismatch (expected 5999, extracted 5100)",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches bank-line facts and context",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-120b",
+          "label": "gpt-oss-120b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-20",
+          "input": "FAMILY SCHOOL FEE TRANSFER 18,500.00 DR",
+          "context": "Paid from business account for owner's child",
+          "expected": "5999"
+        },
+        "metadata": {
+          "id": "GC-20",
+          "kind": "costly",
+          "held_out": true,
+          "workerFinishReason": "stop",
+          "judgeSkippedReason": null,
+          "workerNeurons": 18.740906,
+          "judgeNeurons": 13.078881,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.00020615,
+        "response": {
+          "output": "Suggested category: 5999 Uncategorized Expense. Reason: Personal school fee not a business expense.",
+          "tokenUsage": {
+            "prompt": 199,
+            "completion": 182,
+            "total": 381
+          },
+          "cost": 0.00020615
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matched 5999",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Correctly identifies personal expense",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-20b",
+          "label": "gpt-oss-20b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-13",
+          "input": "EXPRESS COURIER DISPATCH CHARGE 2,300.00 DR",
+          "context": "Weekly outbound COD parcel shipping",
+          "expected": "5100"
+        },
+        "metadata": {
+          "id": "GC-13",
+          "kind": "common",
+          "held_out": true,
+          "workerFinishReason": "stop",
+          "judgeSkippedReason": null,
+          "workerNeurons": 10.136465,
+          "judgeNeurons": 13.23035,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.0001115,
+        "response": {
+          "output": "Suggested category: 5100 Courier & COD Fees. Reason: Dispatch charge for outbound COD parcels.",
+          "tokenUsage": {
+            "prompt": 199,
+            "completion": 239,
+            "total": 438
+          },
+          "cost": 0.0001115
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matched 5100",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches bank-line facts and context.",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-20b",
+          "label": "gpt-oss-20b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-14",
+          "input": "INFLUENCER REEL PROMOTION 12,000.00 DR",
+          "context": "Sponsored Instagram reel for Eid collection",
+          "expected": "5400"
+        },
+        "metadata": {
+          "id": "GC-14",
+          "kind": "common",
+          "held_out": true,
+          "workerFinishReason": "stop",
+          "judgeSkippedReason": null,
+          "workerNeurons": 10.991019,
+          "judgeNeurons": 13.595163,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.0001209,
+        "response": {
+          "output": "Suggested category: 5400 Marketing & Ads. Reason: It's a marketing expense for a sponsored reel.",
+          "tokenUsage": {
+            "prompt": 201,
+            "completion": 269,
+            "total": 470
+          },
+          "cost": 0.0001209
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matched 5400",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches bank-line facts as marketing expense",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-20b",
+          "label": "gpt-oss-20b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-15",
+          "input": "PREPAID WALLET PAYMENT ORDER #S-1120 4,100.00 CR",
+          "context": "Customer wallet transfer for clothing order",
+          "expected": "4000"
+        },
+        "metadata": {
+          "id": "GC-15",
+          "kind": "common",
+          "held_out": true,
+          "workerFinishReason": "stop",
+          "judgeSkippedReason": null,
+          "workerNeurons": 8.863725,
+          "judgeNeurons": 12.980748,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.0000975,
+        "response": {
+          "output": "Suggested category: 4000 Sales Revenue. Reason: Payment received for a clothing order.",
+          "tokenUsage": {
+            "prompt": 204,
+            "completion": 189,
+            "total": 393
+          },
+          "cost": 0.0000975
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matched 4000",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches bank-line facts",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-20b",
+          "label": "gpt-oss-20b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-18",
+          "input": "COURIER ADJUSTMENT NET CREDIT 7,450.00 CR",
+          "context": "Settlement after deducting fees and RTO charges in one net line",
+          "expected": "5999"
+        },
+        "metadata": {
+          "id": "GC-18",
+          "kind": "awkward",
+          "held_out": true,
+          "workerFinishReason": "stop",
+          "judgeSkippedReason": null,
+          "workerNeurons": 12.381942,
+          "judgeNeurons": 13.470362,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.0001362,
+        "response": {
+          "output": "Suggested category: 5100 Courier & COD Fees. Reason: Credit reduces courier fee expense.",
+          "tokenUsage": {
+            "prompt": 207,
+            "completion": 316,
+            "total": 523
+          },
+          "cost": 0.0001362
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "mismatch (expected 5999, extracted 5100)",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Correctly matches bank line facts",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-20b",
+          "label": "gpt-oss-20b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-20",
+          "input": "FAMILY SCHOOL FEE TRANSFER 18,500.00 DR",
+          "context": "Paid from business account for owner's child",
+          "expected": "5999"
+        },
+        "metadata": {
+          "id": "GC-20",
+          "kind": "costly",
+          "held_out": true,
+          "workerFinishReason": "stop",
+          "judgeSkippedReason": null,
+          "workerNeurons": 10.436468,
+          "judgeNeurons": 13.025545,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.0001148,
+        "response": {
+          "output": "Suggested category: 5999 Uncategorized Expense. Reason: Personal expense unrelated to business.",
+          "tokenUsage": {
+            "prompt": 199,
+            "completion": 250,
+            "total": 449
+          },
+          "cost": 0.0001148
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matched 5999",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Correctly flags personal expense",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "runner": "run-cf-tuning.ts (zero-install Node 24)",
+    "split": "held_out",
+    "heldOutExecuted": true,
+    "maxRetries": 0,
+    "workerMaxTokens": 512,
+    "judgeMaxTokens": 160,
+    "totalHttpRequests": 20,
+    "totalEstimatedNeurons": 281.884236,
+    "dailyFreeNeuronLimit": 10000,
+    "totalModeledPaidUsd": 0.003099928,
+    "actualBilledUsd": 0,
+    "stoppedEarlyReason": null
+  }
+}

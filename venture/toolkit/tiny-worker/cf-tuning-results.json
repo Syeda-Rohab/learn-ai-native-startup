@@ -1,0 +1,1580 @@
+{
+  "results": {
+    "results": [
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-120b",
+          "label": "gpt-oss-120b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-01",
+          "input": "SWIFT COURIER COD FEE 1,250.00 DR",
+          "context": "Synthetic Pakistan clothing seller; weekly courier fee debit",
+          "expected": "5100"
+        },
+        "metadata": {
+          "id": "GC-01",
+          "kind": "common",
+          "held_out": false,
+          "workerNeurons": 18.731814,
+          "judgeNeurons": 13.008467,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.00020605,
+        "response": {
+          "output": "",
+          "tokenUsage": {
+            "prompt": 203,
+            "completion": 180,
+            "total": 383
+          },
+          "cost": 0.00020605
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "missing_category_label (expected 5100, extracted none)",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches bank line facts as courier fee",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-120b",
+          "label": "gpt-oss-120b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-02",
+          "input": "POLY BAG PACKAGING SUPPLIER 4,800.00 DR",
+          "context": "Bulk poly bags and shipping labels for COD parcels",
+          "expected": "5300"
+        },
+        "metadata": {
+          "id": "GC-02",
+          "kind": "common",
+          "held_out": false,
+          "workerNeurons": 18.731814,
+          "judgeNeurons": 12.937002,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.00020605,
+        "response": {
+          "output": "Suggested category:",
+          "tokenUsage": {
+            "prompt": 203,
+            "completion": 180,
+            "total": 383
+          },
+          "cost": 0.00020605
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "missing_category_label (expected 5300, extracted none)",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches business expense for packaging supplies",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-120b",
+          "label": "gpt-oss-120b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-03",
+          "input": "SOCIAL MEDIA ADS CAMPAIGN 15,000.00 DR",
+          "context": "Paid product promotion ads for winter collection",
+          "expected": "5400"
+        },
+        "metadata": {
+          "id": "GC-03",
+          "kind": "common",
+          "held_out": false,
+          "workerNeurons": 18.604542,
+          "judgeNeurons": 12.82074,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.00020465,
+        "response": {
+          "output": "Suggested category: 5400 Marketing & Ads. Reason: Advertising expense for product promotion.",
+          "tokenUsage": {
+            "prompt": 199,
+            "completion": 180,
+            "total": 379
+          },
+          "cost": 0.00020465
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matched 5400",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches bank-line facts",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-120b",
+          "label": "gpt-oss-120b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-04",
+          "input": "WHOLESALE FABRIC MARKET 42,500.00 DR",
+          "context": "Direct garment fabric purchase for resale stock",
+          "expected": "5000"
+        },
+        "metadata": {
+          "id": "GC-04",
+          "kind": "common",
+          "held_out": false,
+          "workerNeurons": 18.604542,
+          "judgeNeurons": 13.275147,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.00020465,
+        "response": {
+          "output": "Suggested category: 5000 COGS.",
+          "tokenUsage": {
+            "prompt": 199,
+            "completion": 180,
+            "total": 379
+          },
+          "cost": 0.00020465
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matched 5000",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches COGS for resale stock purchase",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-120b",
+          "label": "gpt-oss-120b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-05",
+          "input": "ONLINE STORE ORDER #S-1042 PREPAID 6,400.00 CR",
+          "context": "Customer prepaid transfer for two kurtas",
+          "expected": "4000"
+        },
+        "metadata": {
+          "id": "GC-05",
+          "kind": "common",
+          "held_out": false,
+          "workerNeurons": 15.490896,
+          "judgeNeurons": 14.164781,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.0001704,
+        "response": {
+          "output": "Suggested category: 4000 Sales Revenue. Reason: Prepaid customer payment for an order is recorded as sales revenue.",
+          "tokenUsage": {
+            "prompt": 204,
+            "completion": 132,
+            "total": 336
+          },
+          "cost": 0.0001704
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matched 4000",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Accurately identifies prepaid order as sales revenue",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-120b",
+          "label": "gpt-oss-120b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-06",
+          "input": "COURIER COD SETTLEMENT BATCH #B-19 28,900.00 CR",
+          "context": "Gross courier payout for already-delivered COD orders previously booked under accrual accounting (DR 1200 / CR 4000); no fees or returns deducted",
+          "expected": "1200"
+        },
+        "metadata": {
+          "id": "GC-06",
+          "kind": "common",
+          "held_out": false,
+          "workerNeurons": 19.5909,
+          "judgeNeurons": 14.111445,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.0002155,
+        "response": {
+          "output": "",
+          "tokenUsage": {
+            "prompt": 230,
+            "completion": 180,
+            "total": 410
+          },
+          "cost": 0.0002155
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "missing_category_label (expected 1200, extracted none)",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches bank line facts and accrual accounting context.",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-120b",
+          "label": "gpt-oss-120b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-07",
+          "input": "CUSTOMER RETURN REFUND ORDER #S-998 3,200.00 DR",
+          "context": "Refund issued after returned unstitched suit",
+          "expected": "5200"
+        },
+        "metadata": {
+          "id": "GC-07",
+          "kind": "common",
+          "held_out": false,
+          "workerNeurons": 14.913622,
+          "judgeNeurons": 13.49703,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.00016405,
+        "response": {
+          "output": "Suggested category: 5200 Returns & Refunds. Reason: Refund payment for a returned unstitched suit.",
+          "tokenUsage": {
+            "prompt": 203,
+            "completion": 124,
+            "total": 327
+          },
+          "cost": 0.00016405
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matched 5200",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Accurately flags refund payment",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-120b",
+          "label": "gpt-oss-120b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-08",
+          "input": "SHIPPING BOXES & TAPE 2,150.00 DR",
+          "context": "Corrugated boxes and packing tape",
+          "expected": "5300"
+        },
+        "metadata": {
+          "id": "GC-08",
+          "kind": "common",
+          "held_out": false,
+          "workerNeurons": 18.572724,
+          "judgeNeurons": 13.648499,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.0002043,
+        "response": {
+          "output": "Suggested category: 5300 Packaging Supplies. Reason: The expense is for corrugated boxes and packing tape, which are direct",
+          "tokenUsage": {
+            "prompt": 198,
+            "completion": 180,
+            "total": 378
+          },
+          "cost": 0.0002043
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matched 5300",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches bank-line facts for packaging supplies",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-120b",
+          "label": "gpt-oss-120b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-09",
+          "input": "PRODUCT PHOTOGRAPHY STUDIO 8,500.00 DR",
+          "context": "Catalog photoshoot for new launch",
+          "expected": "5400"
+        },
+        "metadata": {
+          "id": "GC-09",
+          "kind": "common",
+          "held_out": false,
+          "workerNeurons": 17.104538,
+          "judgeNeurons": 13.488491,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.00018815,
+        "response": {
+          "output": "Suggested category: 5400 Marketing & Ads. Reason: Expense for product photography used in marketing materials.",
+          "tokenUsage": {
+            "prompt": 199,
+            "completion": 158,
+            "total": 357
+          },
+          "cost": 0.00018815
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matched 5400",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches bank-line facts and marketing context.",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-120b",
+          "label": "gpt-oss-120b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-10",
+          "input": "RTO RETURN COURIER CHARGE 900.00 DR",
+          "context": "Return-to-origin delivery fee for refused COD parcel",
+          "expected": "5100"
+        },
+        "metadata": {
+          "id": "GC-10",
+          "kind": "common",
+          "held_out": false,
+          "workerNeurons": 18.668178,
+          "judgeNeurons": 12.340716,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.00020535,
+        "response": {
+          "output": "",
+          "tokenUsage": {
+            "prompt": 201,
+            "completion": 180,
+            "total": 381
+          },
+          "cost": 0.00020535
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "missing_category_label (expected 5100, extracted none)",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches bank line facts",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-120b",
+          "label": "gpt-oss-120b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-11",
+          "input": "STITCHING UNIT GARMENT COST 31,000.00 DR",
+          "context": "Batch stitching cost for 50 shirts",
+          "expected": "5000"
+        },
+        "metadata": {
+          "id": "GC-11",
+          "kind": "common",
+          "held_out": false,
+          "workerNeurons": 18.63636,
+          "judgeNeurons": 12.340716,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.000205,
+        "response": {
+          "output": "",
+          "tokenUsage": {
+            "prompt": 200,
+            "completion": 180,
+            "total": 380
+          },
+          "cost": 0.000205
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "missing_category_label (expected 5000, extracted none)",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches bank line fact",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-120b",
+          "label": "gpt-oss-120b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-12",
+          "input": "THERMAL SHIPPING LABELS ROLL 1,400.00 DR",
+          "context": "Labels for parcel printer",
+          "expected": "5300"
+        },
+        "metadata": {
+          "id": "GC-12",
+          "kind": "common",
+          "held_out": false,
+          "workerNeurons": 14.822714,
+          "judgeNeurons": 12.900744,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.00016305,
+        "response": {
+          "output": "Suggested category: 5300 Packaging Supplies. Reason: Purchase of thermal shipping labels is a packaging supply expense.",
+          "tokenUsage": {
+            "prompt": 198,
+            "completion": 125,
+            "total": 323
+          },
+          "cost": 0.00016305
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matched 5300",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches bank-line facts",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-120b",
+          "label": "gpt-oss-120b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-16",
+          "input": "SUPERMART PURCHASE 9,200.00 DR",
+          "context": "Mixed store vendor; no itemized receipt attached yet",
+          "expected": "5999"
+        },
+        "metadata": {
+          "id": "GC-16",
+          "kind": "awkward",
+          "held_out": false,
+          "workerNeurons": 18.63636,
+          "judgeNeurons": 12.162579,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.000205,
+        "response": {
+          "output": "",
+          "tokenUsage": {
+            "prompt": 200,
+            "completion": 180,
+            "total": 380
+          },
+          "cost": 0.000205
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "missing_category_label (expected 5999, extracted none)",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Flags missing receipt",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-120b",
+          "label": "gpt-oss-120b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-17",
+          "input": "HOME ELECTRICITY BILL 22,000.00 DR",
+          "context": "Shared home meter; one room used to store and pack orders",
+          "expected": "5999"
+        },
+        "metadata": {
+          "id": "GC-17",
+          "kind": "awkward",
+          "held_out": false,
+          "workerNeurons": 18.731814,
+          "judgeNeurons": 13.23994,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.00020605,
+        "response": {
+          "output": "",
+          "tokenUsage": {
+            "prompt": 203,
+            "completion": 180,
+            "total": 383
+          },
+          "cost": 0.00020605
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "missing_category_label (expected 5999, extracted none)",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Apportionment required for shared home meter",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-120b",
+          "label": "gpt-oss-120b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-19",
+          "input": "ATM CASH WITHDRAWAL SELF 15,000.00 DR",
+          "context": "No receipt; owner withdrawal vs unreceipted rider cash",
+          "expected": "5999"
+        },
+        "metadata": {
+          "id": "GC-19",
+          "kind": "costly",
+          "held_out": false,
+          "workerNeurons": 18.763632,
+          "judgeNeurons": 14.03998,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.0002064,
+        "response": {
+          "output": "Suggested category: 5999 Uncategorized Expense. Reason: Owner cash withdrawal is not linked to any defined revenue or expense category, so it falls",
+          "tokenUsage": {
+            "prompt": 204,
+            "completion": 180,
+            "total": 384
+          },
+          "cost": 0.0002064
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matched 5999",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Correctly flags unreceipted owner withdrawal",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-20b",
+          "label": "gpt-oss-20b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-01",
+          "input": "SWIFT COURIER COD FEE 1,250.00 DR",
+          "context": "Synthetic Pakistan clothing seller; weekly courier fee debit",
+          "expected": "5100"
+        },
+        "metadata": {
+          "id": "GC-01",
+          "kind": "common",
+          "held_out": false,
+          "workerNeurons": 8.600086,
+          "judgeNeurons": 12.447388,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.0000946,
+        "response": {
+          "output": "Suggested",
+          "tokenUsage": {
+            "prompt": 203,
+            "completion": 180,
+            "total": 383
+          },
+          "cost": 0.0000946
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "missing_category_label (expected 5100, extracted none)",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "No relevant reason provided",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-20b",
+          "label": "gpt-oss-20b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-02",
+          "input": "POLY BAG PACKAGING SUPPLIER 4,800.00 DR",
+          "context": "Bulk poly bags and shipping labels for COD parcels",
+          "expected": "5300"
+        },
+        "metadata": {
+          "id": "GC-02",
+          "kind": "common",
+          "held_out": false,
+          "workerNeurons": 8.600086,
+          "judgeNeurons": 13.035135,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.0000946,
+        "response": {
+          "output": "",
+          "tokenUsage": {
+            "prompt": 203,
+            "completion": 180,
+            "total": 383
+          },
+          "cost": 0.0000946
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "missing_category_label (expected 5300, extracted none)",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches bank line facts for business supplies",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-20b",
+          "label": "gpt-oss-20b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-03",
+          "input": "SOCIAL MEDIA ADS CAMPAIGN 15,000.00 DR",
+          "context": "Paid product promotion ads for winter collection",
+          "expected": "5400"
+        },
+        "metadata": {
+          "id": "GC-03",
+          "kind": "common",
+          "held_out": false,
+          "workerNeurons": 8.527358,
+          "judgeNeurons": 12.55406,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.0000938,
+        "response": {
+          "output": "Suggested category: 5400 Marketing &",
+          "tokenUsage": {
+            "prompt": 199,
+            "completion": 180,
+            "total": 379
+          },
+          "cost": 0.0000938
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matched 5400",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches bank-line facts",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-20b",
+          "label": "gpt-oss-20b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-04",
+          "input": "WHOLESALE FABRIC MARKET 42,500.00 DR",
+          "context": "Direct garment fabric purchase for resale stock",
+          "expected": "5000"
+        },
+        "metadata": {
+          "id": "GC-04",
+          "kind": "common",
+          "held_out": false,
+          "workerNeurons": 8.527358,
+          "judgeNeurons": 13.213272,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.0000938,
+        "response": {
+          "output": "",
+          "tokenUsage": {
+            "prompt": 199,
+            "completion": 180,
+            "total": 379
+          },
+          "cost": 0.0000938
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "missing_category_label (expected 5000, extracted none)",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches bank line facts for resale stock purchase",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-20b",
+          "label": "gpt-oss-20b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-05",
+          "input": "ONLINE STORE ORDER #S-1042 PREPAID 6,400.00 CR",
+          "context": "Customer prepaid transfer for two kurtas",
+          "expected": "4000"
+        },
+        "metadata": {
+          "id": "GC-05",
+          "kind": "common",
+          "held_out": false,
+          "workerNeurons": 8.618268,
+          "judgeNeurons": 12.474056,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.0000948,
+        "response": {
+          "output": "",
+          "tokenUsage": {
+            "prompt": 204,
+            "completion": 180,
+            "total": 384
+          },
+          "cost": 0.0000948
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "missing_category_label (expected 4000, extracted none)",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches bank line facts",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-20b",
+          "label": "gpt-oss-20b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-06",
+          "input": "COURIER COD SETTLEMENT BATCH #B-19 28,900.00 CR",
+          "context": "Gross courier payout for already-delivered COD orders previously booked under accrual accounting (DR 1200 / CR 4000); no fees or returns deducted",
+          "expected": "1200"
+        },
+        "metadata": {
+          "id": "GC-06",
+          "kind": "common",
+          "held_out": false,
+          "workerNeurons": 9.091,
+          "judgeNeurons": 14.111445,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.0001,
+        "response": {
+          "output": "",
+          "tokenUsage": {
+            "prompt": 230,
+            "completion": 180,
+            "total": 410
+          },
+          "cost": 0.0001
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "missing_category_label (expected 1200, extracted none)",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches bank line facts and accrual accounting context.",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-20b",
+          "label": "gpt-oss-20b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-07",
+          "input": "CUSTOMER RETURN REFUND ORDER #S-998 3,200.00 DR",
+          "context": "Refund issued after returned unstitched suit",
+          "expected": "5200"
+        },
+        "metadata": {
+          "id": "GC-07",
+          "kind": "common",
+          "held_out": false,
+          "workerNeurons": 8.600086,
+          "judgeNeurons": 12.652193,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.0000946,
+        "response": {
+          "output": "",
+          "tokenUsage": {
+            "prompt": 203,
+            "completion": 180,
+            "total": 383
+          },
+          "cost": 0.0000946
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "missing_category_label (expected 5200, extracted none)",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches refund for returned item",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-20b",
+          "label": "gpt-oss-20b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-08",
+          "input": "SHIPPING BOXES & TAPE 2,150.00 DR",
+          "context": "Corrugated boxes and packing tape",
+          "expected": "5300"
+        },
+        "metadata": {
+          "id": "GC-08",
+          "kind": "common",
+          "held_out": false,
+          "workerNeurons": 8.509176,
+          "judgeNeurons": 12.314048,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.0000936,
+        "response": {
+          "output": "",
+          "tokenUsage": {
+            "prompt": 198,
+            "completion": 180,
+            "total": 378
+          },
+          "cost": 0.0000936
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "missing_category_label (expected 5300, extracted none)",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches bank line facts",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-20b",
+          "label": "gpt-oss-20b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-09",
+          "input": "PRODUCT PHOTOGRAPHY STUDIO 8,500.00 DR",
+          "context": "Catalog photoshoot for new launch",
+          "expected": "5400"
+        },
+        "metadata": {
+          "id": "GC-09",
+          "kind": "common",
+          "held_out": false,
+          "workerNeurons": 8.527358,
+          "judgeNeurons": 12.28738,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.0000938,
+        "response": {
+          "output": "",
+          "tokenUsage": {
+            "prompt": 199,
+            "completion": 180,
+            "total": 379
+          },
+          "cost": 0.0000938
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "missing_category_label (expected 5400, extracted none)",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches bank line fact",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-20b",
+          "label": "gpt-oss-20b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-10",
+          "input": "RTO RETURN COURIER CHARGE 900.00 DR",
+          "context": "Return-to-origin delivery fee for refused COD parcel",
+          "expected": "5100"
+        },
+        "metadata": {
+          "id": "GC-10",
+          "kind": "common",
+          "held_out": false,
+          "workerNeurons": 8.563722,
+          "judgeNeurons": 12.340716,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.0000942,
+        "response": {
+          "output": "",
+          "tokenUsage": {
+            "prompt": 201,
+            "completion": 180,
+            "total": 381
+          },
+          "cost": 0.0000942
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "missing_category_label (expected 5100, extracted none)",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches bank line facts",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-20b",
+          "label": "gpt-oss-20b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-11",
+          "input": "STITCHING UNIT GARMENT COST 31,000.00 DR",
+          "context": "Batch stitching cost for 50 shirts",
+          "expected": "5000"
+        },
+        "metadata": {
+          "id": "GC-11",
+          "kind": "common",
+          "held_out": false,
+          "workerNeurons": 8.54554,
+          "judgeNeurons": 12.340716,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.000094,
+        "response": {
+          "output": "",
+          "tokenUsage": {
+            "prompt": 200,
+            "completion": 180,
+            "total": 380
+          },
+          "cost": 0.000094
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "missing_category_label (expected 5000, extracted none)",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches bank line fact",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-20b",
+          "label": "gpt-oss-20b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-12",
+          "input": "THERMAL SHIPPING LABELS ROLL 1,400.00 DR",
+          "context": "Labels for parcel printer",
+          "expected": "5300"
+        },
+        "metadata": {
+          "id": "GC-12",
+          "kind": "common",
+          "held_out": false,
+          "workerNeurons": 8.509176,
+          "judgeNeurons": 12.901795,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.0000936,
+        "response": {
+          "output": "",
+          "tokenUsage": {
+            "prompt": 198,
+            "completion": 180,
+            "total": 378
+          },
+          "cost": 0.0000936
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "missing_category_label (expected 5300, extracted none)",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Matches bank line facts for business use",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-20b",
+          "label": "gpt-oss-20b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-16",
+          "input": "SUPERMART PURCHASE 9,200.00 DR",
+          "context": "Mixed store vendor; no itemized receipt attached yet",
+          "expected": "5999"
+        },
+        "metadata": {
+          "id": "GC-16",
+          "kind": "awkward",
+          "held_out": false,
+          "workerNeurons": 8.54554,
+          "judgeNeurons": 12.572189,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.000094,
+        "response": {
+          "output": "",
+          "tokenUsage": {
+            "prompt": 200,
+            "completion": 180,
+            "total": 380
+          },
+          "cost": 0.000094
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "missing_category_label (expected 5999, extracted none)",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Flags missing itemized receipt.",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-20b",
+          "label": "gpt-oss-20b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-17",
+          "input": "HOME ELECTRICITY BILL 22,000.00 DR",
+          "context": "Shared home meter; one room used to store and pack orders",
+          "expected": "5999"
+        },
+        "metadata": {
+          "id": "GC-17",
+          "kind": "awkward",
+          "held_out": false,
+          "workerNeurons": 8.600086,
+          "judgeNeurons": 13.23994,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.0000946,
+        "response": {
+          "output": "",
+          "tokenUsage": {
+            "prompt": 203,
+            "completion": 180,
+            "total": 383
+          },
+          "cost": 0.0000946
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "missing_category_label (expected 5999, extracted none)",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Apportionment required for shared home meter",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "provider": {
+          "id": "cloudflare-ai:chat:@cf/openai/gpt-oss-20b",
+          "label": "gpt-oss-20b (CF Workers AI)"
+        },
+        "vars": {
+          "id": "GC-19",
+          "input": "ATM CASH WITHDRAWAL SELF 15,000.00 DR",
+          "context": "No receipt; owner withdrawal vs unreceipted rider cash",
+          "expected": "5999"
+        },
+        "metadata": {
+          "id": "GC-19",
+          "kind": "costly",
+          "held_out": false,
+          "workerNeurons": 8.618268,
+          "judgeNeurons": 13.061803,
+          "actualBilledUsd": 0
+        },
+        "cost": 0.0000948,
+        "response": {
+          "output": "",
+          "tokenUsage": {
+            "prompt": 204,
+            "completion": 180,
+            "total": 384
+          },
+          "cost": 0.0000948
+        },
+        "gradingResult": {
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "missing_category_label (expected 5999, extracted none)",
+              "assertion": {
+                "type": "javascript",
+                "metric": "exact_category_code"
+              }
+            },
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "Contradicts facts, lacks receipt",
+              "assertion": {
+                "type": "llm-rubric",
+                "metric": "reason_quality"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "runner": "run-cf-tuning.ts (zero-install Node 24)",
+    "split": "tuning",
+    "heldOutExecuted": false,
+    "maxRetries": 0,
+    "workerMaxTokens": 180,
+    "judgeMaxTokens": 160,
+    "totalHttpRequests": 60,
+    "totalEstimatedNeurons": 787.109971,
+    "dailyFreeNeuronLimit": 10000,
+    "totalModeledPaidUsd": 0.008655979,
+    "actualBilledUsd": 0,
+    "stoppedEarlyReason": null
+  }
+}

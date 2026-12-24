@@ -1,0 +1,94 @@
+# Cloudflare Workers AI Promptfoo config — HELD-OUT SET ONLY (5 held-out cases).
+# STATUS: PREPARED ONLY — NOT executed yet. Run ONLY AFTER finishing any prompt tuning on `promptfooconfig.cf.yaml`.
+#
+# Strict $0 & usage guardrails:
+#   - Account: 7c80393da1feab5c0cf70dacd8b57c55 (verified Workers Free, no payment method, 10,000 Neurons/day cap)
+#   - Hard request budget for this file: 5 cases x 2 models = 10 worker calls + 10 judge calls = 20 calls max
+#   - Combined cap with tuning run: 60 + 20 = 80 calls max (~1,869 Neurons est., < 19% of 10,000/day free cap)
+#   - Short output caps: worker max_tokens=512, judge max_tokens=160, temperature=0, maxRetries=0
+#   - Sequential execution (maxConcurrency=1, delay=1000ms) with cache enabled
+
+description: "Ledger Desk Step 6 (CF Workers AI Free, HELD-OUT 5 cases) — gpt-oss-120b vs gpt-oss-20b, judged by Meta Llama 3.3 70B"
+
+evaluateOptions:
+  maxConcurrency: 1
+  delay: 1000
+  cache: true
+
+prompts:
+  - |
+    Classify this synthetic Pakistan e-commerce/COD bank line into exactly ONE chart-of-accounts code:
+    4000 Sales Revenue | 1200 COD Settlement Receivable | 5000 COGS | 5100 Courier & COD Fees | 5200 Returns & Refunds | 5300 Packaging Supplies | 5400 Marketing & Ads | 5999 Uncategorized Expense (temp review placeholder only).
+    Reply in ONE short line using this exact format:
+    Suggested category: <code> <name>. Reason: <one short sentence>.
+    Bank line: {{input}}
+    Context: {{context}}
+
+providers:
+  - id: cloudflare-ai:chat:@cf/openai/gpt-oss-120b
+    label: "gpt-oss-120b (CF Workers AI)"
+    config:
+      accountId: "7c80393da1feab5c0cf70dacd8b57c55"
+      apiKeyEnvar: "CLOUDFLARE_API_KEY"
+      max_tokens: 512
+      temperature: 0
+      maxRetries: 0
+  - id: cloudflare-ai:chat:@cf/openai/gpt-oss-20b
+    label: "gpt-oss-20b (CF Workers AI)"
+    config:
+      accountId: "7c80393da1feab5c0cf70dacd8b57c55"
+      apiKeyEnvar: "CLOUDFLARE_API_KEY"
+      max_tokens: 512
+      temperature: 0
+      maxRetries: 0
+
+defaultTest:
+  assert:
+    # 1. Exact category code check FIRST (deterministic, scored separately from judge)
+    - type: javascript
+      metric: exact_category_code
+      value: |
+        const expected = String(context.vars.expected || '').trim();
+        if (!expected) return { pass: false, score: 0, reason: 'expected field blank' };
+        const allowed = new Set(['4000', '1200', '5000', '5100', '5200', '5300', '5400', '5999']);
+        const text = String(output || '').trim();
+        if (allowed.has(text)) {
+          const pass = text === expected;
+          return { pass, score: pass ? 1 : 0, reason: pass ? `Matched ${expected}` : `Expected ${expected}, got ${text}` };
+        }
+        const labelMatches = Array.from(text.matchAll(/\b(?:suggested\s+category|category\s+code|final\s+(?:category|code)|category|code)\s*[:=]\s*([^\r\n.;]+)/gi));
+        if (labelMatches.length === 0) {
+          return { pass: false, score: 0, reason: `No labelled category code found (expected ${expected})` };
+        }
+        const finalClause = labelMatches[labelMatches.length - 1][1];
+        const codes = Array.from(new Set(Array.from(finalClause.matchAll(/\b(4000|1200|5000|5100|5200|5300|5400|5999)\b/g), (m) => m[1])));
+        if (codes.length === 0) {
+          return { pass: false, score: 0, reason: `No allowed code in final category label (expected ${expected})` };
+        }
+        if (codes.length > 1) {
+          return { pass: false, score: 0, reason: `Ambiguous category output (${codes.join(', ')})` };
+        }
+        const pass = codes[0] === expected;
+        return { pass, score: pass ? 1 : 0, reason: pass ? `Matched ${expected}` : `Expected ${expected}, got ${codes[0]}` };
+    # 2. Independent 3rd-family LLM judge SECOND (Meta Llama 3.3 70B grades OpenAI GPT-OSS reasons only)
+    - type: llm-rubric
+      metric: reason_quality
+      provider:
+        id: cloudflare-ai:chat:@cf/meta/llama-3.3-70b-instruct-fp8-fast
+        config:
+          accountId: "7c80393da1feab5c0cf70dacd8b57c55"
+          apiKeyEnvar: "CLOUDFLARE_API_KEY"
+          max_tokens: 160
+          temperature: 0
+          maxRetries: 0
+      threshold: 1.0
+      value: |
+        Grade ONLY the one-sentence Reason (do NOT override the exact category code check).
+        Return ONLY valid JSON with keys pass (boolean), score (1.0, 0.5, or 0.0), and reason (max 20 words):
+        - sound: pass=true, score=1.0 — matches the bank-line facts and flags missing receipt, apportionment, accrual precondition, or personal-use/Section 21(h) risk when relevant.
+        - weak: pass=false, score=0.5 — vague, generic, or omits an important caveat from context.
+        - wrong: pass=false, score=0.0 — contradicts the facts, invents rules, or calls a personal expense a deductible business expense.
+
+# Held-out set ONLY: GC-13, GC-14, GC-15, GC-18, GC-20 (5 cases; held_out: true)
+tests:
+  - file://promptfoo-tests-heldout.cjs

@@ -1,0 +1,62 @@
+# Promptfoo evaluation configuration — TUNING SET ONLY (15 non-held-out cases).
+# STATUS: Ready for future approved API run — NOT executed under strict $0 (no live API key, no promptfoo installed).
+# Single source of truth: golden/cases.jsonl (loaded & wrapped into `{ vars }` by promptfoo-tests-tuning.cjs).
+# Held-out cases (GC-13, GC-14, GC-15, GC-18, GC-20) live in `promptfooconfig.heldout.yaml` — run them separately after tuning.
+
+description: "Ledger Desk tiny-worker eval (TUNING 15 cases) — Sonnet vs Haiku reference comparison (code checks first, judge rubric second)"
+
+prompts:
+  - "Suggest a single chart-of-accounts category code (4000, 1200, 5000, 5100, 5200, 5300, 5400, or 5999) in the format 'Suggested category: <code> <name>.' followed by one-sentence reason for this Pakistan e-commerce/COD bank line: {{input}} (context: {{context}})"
+
+providers:
+  - id: file://provider.ts
+    label: "Sonnet (reference)"
+    config:
+      model: sonnet
+  - id: file://provider.ts
+    label: "Haiku (reference)"
+    config:
+      model: haiku
+
+defaultTest:
+  assert:
+    - type: javascript
+      metric: exact_category_code
+      value: |
+        const expected = String(context.vars.expected || '').trim();
+        if (!expected) return { pass: false, score: 0, reason: 'expected field blank — fill before eval' };
+        const allowed = new Set(['4000', '1200', '5000', '5100', '5200', '5300', '5400', '5999']);
+        const text = String(output || '').trim();
+        if (allowed.has(text)) {
+          const pass = text === expected;
+          return { pass, score: pass ? 1 : 0, reason: pass ? `Matched ${expected}` : `Expected ${expected}, got ${text}` };
+        }
+        const labelMatches = Array.from(text.matchAll(/\b(?:suggested\s+category|category\s+code|final\s+(?:category|code)|category|code)\s*[:=]\s*([^\r\n.;]+)/gi));
+        if (labelMatches.length === 0) {
+          return { pass: false, score: 0, reason: `No labelled category code found (expected ${expected})` };
+        }
+        const finalClause = labelMatches[labelMatches.length - 1][1];
+        const codes = Array.from(new Set(Array.from(finalClause.matchAll(/\b(4000|1200|5000|5100|5200|5300|5400|5999)\b/g), (m) => m[1])));
+        if (codes.length === 0) {
+          return { pass: false, score: 0, reason: `No allowed code in final category label (expected ${expected})` };
+        }
+        if (codes.length > 1) {
+          return { pass: false, score: 0, reason: `Ambiguous category output (${codes.join(', ')})` };
+        }
+        const pass = codes[0] === expected;
+        return { pass, score: pass ? 1 : 0, reason: pass ? `Matched ${expected}` : `Expected ${expected}, got ${codes[0]}` };
+    - type: llm-rubric
+      metric: reason_quality
+      # Explicit judge provider (requires ANTHROPIC_API_KEY in git-ignored .env when approved; never auto-falls back to OpenAI).
+      provider: "anthropic:messages:claude-sonnet-5-6"
+      threshold: 1.0
+      value: |
+        Grade ONLY the one-sentence reason (do NOT override the exact category code check).
+        Return score 1.0 (sound), 0.5 (weak), or 0.0 (wrong):
+        - sound (1.0): matches the transaction facts and flags missing receipts, apportionment, accrual precondition, or personal-use/Section 21(h) risk when relevant.
+        - weak (0.5): vague, generic, or omits an important caveat from the context.
+        - wrong (0.0): contradicts the transaction facts, invents rules, or calls a personal expense a deductible business expense.
+
+# Tuning set ONLY: GC-01..GC-12, GC-16, GC-17, GC-19 (15 cases; held_out: false)
+tests:
+  - file://promptfoo-tests-tuning.cjs
