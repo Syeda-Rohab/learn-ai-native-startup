@@ -1,0 +1,239 @@
+{
+  "format": 1,
+  "build_id": "sha256:c34c17442f364f82544ca4e3fa49d0b809e92c129464ab8b929e95d6b3f79d86",
+  "ksor_version": "0.0.84",
+  "okf": {
+    "version": "0.2",
+    "commit": "ad30107c31c06aec8a7d5636e0d1058118604e6f",
+    "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
+  },
+  "source_commit": null,
+  "dirty": true,
+  "as_of": "2026-12-24T19:08:00.688Z",
+  "drafts": "hidden",
+  "instance_sha256": "f19a62a74e7e8682002bdc10e21547450f93177a6d9b09bd886b259cd4fe2914",
+  "policy_sha256": "690270ee3fb3f008dd9dcb575bc558b127bead8b57c1ec1c315c70f595eab2a0",
+  "people_sha256": "8bc70a07fac930ee3cc348ef60d5a4ad18df05519fb0c202c6ebb373beb12e95",
+  "ledger_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "ledger_entries": [],
+  "audiences": {
+    "registry": [
+      "internal"
+    ],
+    "viewers": {
+      "public": [
+        "public"
+      ],
+      "internal": [
+        "public",
+        "internal"
+      ]
+    }
+  },
+  "documents": [
+    {
+      "path": "rules/01-wholly-and-exclusively-business.md",
+      "sha256": "13fe14e6b27d5c89533025911a8d925fb134d4355a46926967d73eeafdcaddfc",
+      "status": "draft",
+      "audience": [
+        "internal"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/02-personal-expenses-disallowed.md",
+      "sha256": "8ddfea203cd36be8f0a9c9a32435803a517b787d888ea6ad2bea9c47eab91c60",
+      "status": "draft",
+      "audience": [
+        "internal"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/03-mixed-cost-apportionment.md",
+      "sha256": "383d5298901eb8e3da33984275e6b654c598cb669cc8e927fb22f45c69b0d091",
+      "status": "draft",
+      "audience": [
+        "internal"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/04-cash-expenditure-threshold.md",
+      "sha256": "42c5758ba0e25c61f24123abd7e68342c2f392f01da371280a88296260be4289",
+      "status": "draft",
+      "audience": [
+        "internal"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/05-cash-salary-threshold.md",
+      "sha256": "8aadab0f867b611d07334d7e42aff51221186cfc82940b0a0396a41fcdc29ade",
+      "status": "draft",
+      "audience": [
+        "internal"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/06-owner-drawings-not-expense.md",
+      "sha256": "01a637f4481baf9e733f5945573c776a932f95f7e451c6847a47313de8673f62",
+      "status": "draft",
+      "audience": [
+        "internal"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/07-six-year-record-retention.md",
+      "sha256": "0e1a5f67a3cabee1ac66e50466c20ccd56fb797d8bba226d846c64994e4e1a1f",
+      "status": "draft",
+      "audience": [
+        "internal"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/08-unreceipted-vague-vendor-escalation.md",
+      "sha256": "dcee9d67d7649cb7cf8eed9bae055b03f6d1944e9424e7047f74ce4562b69731",
+      "status": "draft",
+      "audience": [
+        "internal"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/09-credit-inflow-never-expense.md",
+      "sha256": "30550c4b7adbcacd63739a8dc08b141122ed9f075e78000f3ecc2d235d571649",
+      "status": "draft",
+      "audience": [
+        "internal"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/10-cod-settlement-gross-reconciliation.md",
+      "sha256": "cb0fb99c6f6275e0adc99750046aebc03eee5448f4a364d9b58d67411d88fe13",
+      "status": "draft",
+      "audience": [
+        "internal"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/11-cod-order-lifecycle-statuses.md",
+      "sha256": "3622f9cf6648d0927bcd5d1c2a734d849482539dcb61bacf564ab743acefe5e8",
+      "status": "draft",
+      "audience": [
+        "internal"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/12-rto-return-courier-fees.md",
+      "sha256": "6d1bdfe0a4eb0eebd35a901b2a89dcfa98aa98364dccf86f377198df1fdb2305",
+      "status": "draft",
+      "audience": [
+        "internal"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/13-customer-returns-and-refunds.md",
+      "sha256": "c3338153cad215009f0016dd0593982e8005414d353fa9c4d4da630d49280c39",
+      "status": "draft",
+      "audience": [
+        "internal"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/14-cancelled-orders-no-revenue.md",
+      "sha256": "1224f65c876711ad8b49c4a7f775b0003a9712c07f5b54ff471ea313f4b3d25a",
+      "status": "draft",
+      "audience": [
+        "internal"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/15-prepaid-orders-revenue-timing.md",
+      "sha256": "32e0838c300de5bf69b4058a5e1e0a8fc583b924c5576121e72b902eb69120e3",
+      "status": "draft",
+      "audience": [
+        "internal"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/16-accrual-cod-receivable-clearing.md",
+      "sha256": "e85623ee8e805a7f4d991bbf42378e90a4cd9565a1aa112673fcb59830becf98",
+      "status": "draft",
+      "audience": [
+        "internal"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/17-direct-cogs-garments-packaging.md",
+      "sha256": "486ca1cb34166f0a783ee3baf93b71c8f9429b04e0711eeb02438466a706d833",
+      "status": "draft",
+      "audience": [
+        "internal"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/18-marketing-ads-and-photography.md",
+      "sha256": "afe0df786cb457f15a1a765a2e47d285cceb5cac5e1eb211a3812dea7ba10d83",
+      "status": "draft",
+      "audience": [
+        "internal"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/19-monthly-net-profit-formula.md",
+      "sha256": "9e348eb5ace7c44c8c4a5da3e3cf62859b368330c3fed28785a770d6fca7861c",
+      "status": "draft",
+      "audience": [
+        "internal"
+      ],
+      "admitted": []
+    },
+    {
+      "path": "rules/20-human-review-and-non-authoritative-judge.md",
+      "sha256": "c8d5c322b5a559a58e8532912c7270383c973d5cb4ebfc9b264dda13ce5c63c0",
+      "status": "draft",
+      "audience": [
+        "internal"
+      ],
+      "admitted": []
+    }
+  ],
+  "companions": [],
+  "assets": [],
+  "indexes": [
+    {
+      "path": "index.md",
+      "sha256": "cb618e2cf96f2366b492bcae9a4429d316879606e46b07beffc2a9a54d4b3193"
+    },
+    {
+      "path": "rules/index.md",
+      "sha256": "cd3185e728a7503a569b3e62a98778709f4f859cd51003540c8ab9eb5c26cdad"
+    }
+  ],
+  "bundles": [
+    {
+      "viewer": "public",
+      "sha256": "00c1a9d793f8a6d10294ea199f8dacf4cbe3a9d913c7ceb2e8056e3bc52f5b80",
+      "files": 1
+    },
+    {
+      "viewer": "internal",
+      "sha256": "00c1a9d793f8a6d10294ea199f8dacf4cbe3a9d913c7ceb2e8056e3bc52f5b80",
+      "files": 1
+    }
+  ]
+}

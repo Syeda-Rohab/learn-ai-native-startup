@@ -1,0 +1,22 @@
+# Rules
+
+* [Wholly and exclusively for business](01-wholly-and-exclusively-business.md) - Deduct a cost as a business expense only when it is incurred wholly and exclusively for the clothing business (e.g., courier COD fees, poly bags, paid ads, wholesale fabric).
+* [Personal and household expenses disallowed](02-personal-expenses-disallowed.md) - Personal, family, or domestic expenditures are never allowed as business deductions.
+* [Shared/mixed costs require documented apportionment](03-mixed-cost-apportionment.md) - When one bill covers both home/personal and clothing-store use (electricity, internet, fuel), never claim 100% automatically.
+* [Banking-channel warning for cash expenditures](04-cash-expenditure-threshold.md) - Flag cash supplier payments above the current statutory Finance Act threshold for `Needs Human Review`, even when clearly business-related, because payment outside banking...
+* [Cash salary payment warning](05-cash-salary-threshold.md) - Salaries paid in cash above the current Section 21(m) statutory threshold risk disallowance unless paid via crossed cheque, bank transfer, or digital channel.
+* [Owner cash withdrawals are equity movements, not expenses](06-owner-drawings-not-expense.md) - ATM cash withdrawals and transfers to the owner's personal account are owner drawings (equity movement), never business expenses.
+* [Six-year record retention for invoices and courier statements](07-six-year-record-retention.md) - Retain supplier invoices, bank statements, courier COD settlement sheets, and expense bills for six years (longer if a legal dispute applies).
+* [Unreceipted or vague vendors escalate to human review](08-unreceipted-vague-vendor-escalation.md) - Never guess `COGS` or another expense code for a vague/mixed vendor debit lacking an itemized receipt.
+* [Credit inflows never post to expense accounts](09-credit-inflow-never-expense.md) - A bank credit inflow (`CR`) must never be booked into an expense account (`5xxx`).
+* [Gross COD settlement reconciliation formula](10-cod-settlement-gross-reconciliation.md) - Never record a net courier bank payout alone as sales revenue.
+* [COD order lifecycle statuses](11-cod-order-lifecycle-statuses.md) - Every Cash on Delivery order must be assigned exactly one lifecycle status before monthly closing: `Delivered`, `Returned/RTO`, `Cancelled`, or `In Transit / Pending Settlement`.
+* [RTO return courier fees separate from refunds](12-rto-return-courier-fees.md) - Courier charges deducted for Return-to-Origin (RTO) parcels must be recorded in `5100 Courier & COD Fees`, separate from customer cash refunds (`5200`).
+* [Customer returns and refunds handling](13-customer-returns-and-refunds.md) - Cash refunded to a customer after a delivered order is returned must be linked to the original order ID and flagged as a refund, never logged as a new supplier expense or...
+* [Cancelled orders never book revenue or COGS](14-cancelled-orders-no-revenue.md) - An order cancelled before dispatch never creates sales revenue (`4000`) or cost of goods sold (`5000`).
+* [Prepaid orders and revenue timing](15-prepaid-orders-revenue-timing.md) - Cash received via bank transfer, Easypaisa, or JazzCash before an order is dispatched is an advance from the customer, not earned revenue yet.
+* [Accrual COD receivable clearing precondition](16-accrual-cod-receivable-clearing.md) - Only clear a courier payout against `1200 Accounts Receivable / COD Receivable` when an earlier accrual entry (`DR 1200 / CR 4000`) already recorded that exact sale on dispatch...
+* [Direct COGS for garments and packaging](17-direct-cogs-garments-packaging.md) - Fabric, stitching, embroidery, and finished-garment purchases map to `5000` (Cost of Goods Sold) in the Step 2 demo flow, while dispatch poly bags, woven labels, tags, and...
+* [Marketing ads, influencer reels, and shoots](18-marketing-ads-and-photography.md) - Paid social ads (Meta/Instagram/TikTok), influencer reel fees, and catalog photography directly promoting the clothing brand map to `5400` (Marketing & Advertising), provided a...
+* [Deterministic monthly net-profit formula](19-monthly-net-profit-formula.md) - Monthly net profit must always be calculated by deterministic code over reconciled decimal amounts—never by LLM arithmetic.
+* [Human review and non-authoritative LLM judge](20-human-review-and-non-authoritative-judge.md) - Deterministic code checks are authoritative; an LLM judge is advisory only and must never approve an accounting classification or suppress a human review flag.

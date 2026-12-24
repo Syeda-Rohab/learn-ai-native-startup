@@ -1,0 +1,12 @@
+# Governance policy for Ledger Desk's Knowledge System of Record (Step 8).
+# Real @panaversity/ksor 0.0.84 schema.
+# Interim authority is human:founder until a qualified Pakistani CA / tax practitioner joins (human:expert).
+# No AI model may ever approve or admit documents in knowledge/rules/.
+version: "0.1"
+audiences:
+  internal:
+    description: Ledger Desk internal AI workers and human reviewers (not public customer advice)
+approval_authorities:
+  - actors: [human:founder]
+takedown_authorities:
+  actors: [human:founder]
