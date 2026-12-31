@@ -34,7 +34,8 @@ Hours: ___
 
 ## Practice questions
 
-*(Pending founder first attempt — answer the 10 official questions in `step-09-a-problem-you-can-test/README.md` before viewing the key. Do not fabricate scores.)*
+Practice: 6 of 10 (1 A, 2 C, 3 A, 4 C, 5 A B, 6 C, 7 B, 8 A, 9 B, 10 B)
+Missed: 1 (Domain 2, 2.3, re-read Key concepts), 4 (Domain 2, 2.3, re-read Key concepts), 5 (Domain 2, 2.3, re-read Key concepts), 9 (Domain 2, 2.3, re-read Key concepts)
 
 ## Reflection
 
