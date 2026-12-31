@@ -3,8 +3,8 @@
 **Done when:** `venture/docs/market.md` covers all six required sections (4-tier competitors with APIs/marketplaces and strongest cases, grouped complaints with zero reviewer names, bottom-up TAM/SAM/SOM with smallest defensible SOM as headline, who decides, 3 sourced trends, and road to scale with explicit math and expansion path), every source URL is logged for manual founder opening, and Step 10 checks pass with zero fabricated numbers or personal details.
 
 - **Route:** On my own (solo founder, strict `$0` budget)
-- **Hours:** ___ *(founder to fill honestly)*
-- **Source link check status:** `16` links included in `venture/docs/market.md`, gathered and checked via `search_web` summaries on `2026-12-31` *(sandbox has no outbound HTTP; **founder must manually click/open each link before tagging `step-10-done`** and update this line with exact opened count, e.g. `16/16 opened`).*
+- **Hours:** 30 minutes
+- **Source link check status:** Original `30`-URL audit preserved in `market.md` Section 7 (`21` OK/Redirect, `5` × `404`, `3` × Timeout/HTML, `1` × CAPTCHA). Replacement pass (Section 7b, `2026-12-31`) resolved **5 of 6** (`DigiKhata` Play/App Store, `Rupin` Play, `PBS` dashboard + `12.07 MB` PDF, `SBP` FY25/FY26 genuine PDFs). Final pass (Section 7c, `2027-01-01`) resolved **2 more**: `ecom.leopardscourier.com/` (`HTTP 200`, API behind login) and `datareportal.com/reports/digital-2026-pakistan` (`HTTP 200`, **`79.9M`** social media identities Oct 2025 — corrected unverified `~94.1M` claim). **Final live-verified count: `28` of `30`. Only `2` remain honestly unverified:** CreditBook Play Store (`NOT FOUND` — no link on `creditbook.pk`) and QuickBooks reviews (`403` bot checks on Trustpilot/Capterra/G2 — never bypassed).
 
 ## What I did
 - Mapped **competitors in 4 tiers**:
@@ -17,10 +17,10 @@
 - Built **bottom-up TAM / SAM / SOM** anchored on SBP Payment Systems Reviews (`23,356` FY26 bank-registered e-commerce merchants, up from `9,584` FY25 and `7,816` FY24), PBS 7th Census (`241.49M`), DataReportal (`~94.1M` social media identities, late 2026), and `trade.gov` (`95%` COD) — **smallest defensible SOM as headline: `70 sellers × PKR 5,000/mo = PKR 4.2M/yr (≈ $15.2K/yr)`**.
 - Documented **who decides**, **3 sourced trends** (regulatory, technological, people/behaviour — two marked Mixed tailwind+headwind honestly), and **two illustrative road-to-scale scenarios** (`$1M` at `5×` vs. `$1B` at `10×`) plus a 3-stage expansion path.
 
-## My own road-to-scale guess *(founder to write before approving Section 6)*
-- **Target valuation:** ___ *(illustrative scenarios shown in `market.md` Section 6; founder must write her own target)*
-- **Assumed revenue multiple & why:** ___
-- **My verdict in my own words (venture-scale / strong profitable smaller market / change market):** ___
+## My own road-to-scale guess *(Founder-approved PROVISIONAL planning target, `2027-01-01`)*
+- **Target valuation:** **`$1,000,000` (`≈ PKR 276M`) — PROVISIONAL 3–5 year planning target only** *(NOT a market benchmark, proven valuation, or guaranteed outcome).*
+- **Assumed revenue multiple & why:** **`5×` annual revenue — explicitly unverified planning assumption** *(conservative hybrid AI + human-reviewed SMB service/software assumption; margins, retention, and churn remain untested).*
+- **My verdict in my own words:** Focused smaller market — not independently proven venture-scale. The current Pakistan small clothing COD beachhead (`~$1.52M/yr` base SAM) could support a focused profitable niche or serve as a wedge into broader Pakistan/regional COD finance ops, whereas `$1B` at `10×` needs `65.7×` the entire beachhead SAM. Even the provisional `$1M` target (`$200,000/yr` = `920` sellers at `PKR 5,000/mo`, or `13.1%` of base SAM / `45.0%` of formal floor) depends on Step 12 proving real willingness to pay despite free tiers from ShipOps, Courierify, and Zoho Books.
 
 ## Gilsdorf grades (with evidence — Round 1 self-audit)
 - **Competitor coverage & objectivity:** **8/10** *(strongest case argued for every tier including free ShipOps/Courierify/Sheets; capped below 9 because direct browser clicks and local ERP pricing/review threads are not yet manually verified).*
@@ -28,14 +28,14 @@
 - **Road to scale math:** **8.5/10** *(every division checked cleanly, multiple labelled as assumption, beachhead proven unable to carry `$1B` alone; capped until founder enters her own valuation target & verdict above).*
 
 ## What I would do differently
-___ *(founder to write in her own words)*
+Main competitors aur market size par kaam shuru karne se pehle reachable customers ki tadaad aur unke actual spending ka zyada ehtiyat se estimate banati. Saath hi competitor research mein unke strong points aur apne idea ke khilaf evidence ko bhi importance deti.
 
 ## Practice questions
 *Official Step 10 README has **12 practice questions** (note: checklist says "ten" as a minor README typo; answered all 12 before viewing answers).*
 Practice: 10 of 12 (1 D, 2 B, 3 A, 4 A D, 5 A, 6 B, 7 C, 8 B, 9 A, 10 C, 11 B, 12 C)
 Missed: 4 (Domain 2, 2.3, re-read Key concepts), 11 (Domain 2, 2.3, re-read What you will build)
 
-## Reflection *(founder to write 3 lines in her own words)*
-- **What I learned:** ___
-- **What was hard and how I got past it:** ___
-- **What I will learn next on your own:** ___
+## Reflection
+- **What I learned:** Bara global market hona mere liye reachable market hone ka saboot nahi.
+- **What was hard and how I got past it:** Competitors ko sirf features se nahi, unke APIs aur marketplaces se bhi evaluate karna chahiye.
+- **What I will learn next on your own:** Market size ke numbers assumptions aur reliable sources ke saath clearly explain karne chahiye.
