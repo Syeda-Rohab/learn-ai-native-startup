@@ -91,9 +91,11 @@
 
 ---
 
-## Part 6 — Founder Human Rehearsal Checklist *(Recommended Before Step 12 — `0/12` `NOT VERIFIED / PENDING`)*
+## Part 6 — Founder Human Rehearsal Checklist *(Recommended Before Step 12 — `0/12` Human Checkboxes Verified)*
 
-*Important distinction: This checklist is a **recommended pre-Step-12 practice aid** created from Step 11 prompt 5 — it is **NOT** a mandatory line item in the official Step 11 **Submission checklist** (all 10 mandatory items before the tag are verified). Do **NOT** check off any box below until independently performed. AI simulations and inaccessible external ChatGPT sessions are **NOT** counted as human rehearsal.*
+*Important distinction: This checklist is a **recommended pre-Step-12 practice aid** created from Step 11 prompt 5 — it is **NOT** a mandatory line item in the official Step 11 **Submission checklist** (all 10 mandatory items before the tag are verified). Do **NOT** check off any box below until independently performed.*
+
+> **Founder-reported `AI-assisted fictional practice` (`2027-01-01`, external ChatGPT — NOT a human rehearsal or real customer interview):** The founder completed **`Q1`–`Q11` AI-assisted practice** focusing on **neutral questioning**, **understanding the seller's real problems**, **avoiding premature product pitches**, and **exploring root causes**. *(External transcript is not stored in this repo; all physical/human-rehearsal actions below — consent read-aloud `<45s`, blank scratchpad, 20-min timer, and live human rehearsal — remain **`NOT VERIFIED / PENDING`**.)*
 
 ### Before You Start (2 minutes)
 - [ ] Read **consent script** (`consent.md`) aloud once so it takes under 45 seconds. — *`NOT VERIFIED / PENDING`*

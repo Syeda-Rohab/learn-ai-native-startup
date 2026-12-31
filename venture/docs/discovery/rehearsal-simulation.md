@@ -92,5 +92,5 @@
 | **Deflection Probes (1–3)** | **Probe 1** (*"mostly fine"* → last time it wasn't) · **Probe 2** (*"I'd use it"* → last-30-day time/money spent) · **Probe 3** (*"just bank SMS"* → separating delivered vs. RTO vs. missing) | Non-judgemental curiosity — never quiz or scold |
 | **Closing (`Q10`–`Q11`)** | `Q10` *"What did I forget to ask?"* · `Q11` optional referral ask | Record any referred contact **outside Git** |
 
-- **Part 6 checklist status (`interview-guide.md`):** **`0` of `12` marked complete** *(remains `[ ]` pending until independently performed/verified — no checkboxes ticked from an inaccessible external chat).*
-- **Genuine takeaways:** Existing founder-approved Step 11 reflections remain recorded verbatim in `step-11-plan-customer-discovery/NOTES.md`; any additional session-specific takeaways from the external ChatGPT session remain **pending founder entry** (not fabricated).
+- **Part 6 checklist status (`interview-guide.md`):** **`0` of `12` human-rehearsal checkboxes marked `[x]`** *(consent read-aloud `<45s`, blank scratchpad, 20-min timer, and unconfirmed physical/human actions remain `NOT VERIFIED / PENDING`).*
+- **Founder-reported focus areas completed in ChatGPT (`2027-01-01`, `AI-assisted fictional practice` — NOT human rehearsal or real customer interview):** neutral questioning, understanding the seller's real problems, avoiding premature product pitches, and exploring root causes across `Q1`–`Q11`. *(Transcript remains external to this repository.)*
