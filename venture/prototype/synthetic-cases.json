@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "label": "SYNTHETIC DATA ONLY — Made-up Pakistani clothing COD month (ZERO real people or businesses)",
+    "currency": "PKR",
+    "month": "2026-11 (Synthetic Sample)",
+    "notes": "All amounts stored as exact integer paisa (1 PKR = 100 paisa). Never replace with real customer statements."
+  },
+  "autoMatched": [
+    { "id": "SYN-01", "date": "2026-11-03", "label": "Delivered COD payout batch A (18 parcels)", "kind": "revenue", "amountPaisa": 7200000 },
+    { "id": "SYN-02", "date": "2026-11-10", "label": "Delivered COD payout batch B (22 parcels)", "kind": "revenue", "amountPaisa": 8800000 },
+    { "id": "SYN-03", "date": "2026-11-17", "label": "Delivered COD payout batch C (15 parcels)", "kind": "revenue", "amountPaisa": 6000000 },
+    { "id": "SYN-04", "date": "2026-11-05", "label": "Wholesale unstitched cotton fabric bill (receipted)", "kind": "cogs", "amountPaisa": 9500000 },
+    { "id": "SYN-05", "date": "2026-11-08", "label": "Courier forward delivery fees (55 parcels)", "kind": "courier_fee", "amountPaisa": 1375000 },
+    { "id": "SYN-06", "date": "2026-11-12", "label": "Flyers & poly-mailer packaging (receipted)", "kind": "packaging", "amountPaisa": 650000 },
+    { "id": "SYN-07", "date": "2026-11-19", "label": "Meta ad spend (card receipt)", "kind": "ads", "amountPaisa": 2400000 }
+  ],
+  "unclear": [
+    {
+      "id": "SYN-08",
+      "date": "2026-11-21",
+      "label": "PostEx deduction: -PKR 4,800 (2 refused parcels + weight diff)",
+      "amountPaisa": 480000,
+      "question": "Did the courier refund or adjust this deduction later, or is it an unrecovered fee?",
+      "options": [
+        { "id": "unrecovered_rto", "label": "Unrecovered return/RTO fee (business expense)" },
+        { "id": "temp_delay", "label": "Temporary delay — expect payout next cycle (hold for review)" },
+        { "id": "unsure", "label": "Not sure yet (hold for human review)" }
+      ]
+    },
+    {
+      "id": "SYN-09",
+      "date": "2026-11-24",
+      "label": "Cash paid to pickup rider — PKR 5,000 (NO receipt)",
+      "amountPaisa": 500000,
+      "question": "What was this PKR 5,000 cash payout for?",
+      "options": [
+        { "id": "business_unreceipted", "label": "Packaging/rider expense (no receipt — hold for review)" },
+        { "id": "owner_draw", "label": "Personal cash taken out (Owner Drawings — NOT expense)" },
+        { "id": "unsure", "label": "Not sure yet (hold for human review)" }
+      ]
+    },
+    {
+      "id": "SYN-10",
+      "date": "2026-11-26",
+      "label": "Bank transfer: School fee payment — PKR 18,500",
+      "amountPaisa": 1850000,
+      "question": "This came from the same bank account. Is it a personal expense or business expense?",
+      "options": [
+        { "id": "owner_draw", "label": "Personal / family (Owner Drawings — excluded from profit)" },
+        { "id": "mixed_review", "label": "Mixed / unsure (hold for human review — NEVER auto-deduct)" },
+        { "id": "unsure", "label": "Not sure yet (hold for human review)" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ledger Desk — Synthetic Month-Close Prop (Step 14)</title>
+  <style>
+    :root { --bg:#f6f7f9; --card:#ffffff; --ink:#17202a; --muted:#566573; --line:#d5dbdb; --accent:#1b4f72; --warn:#b7791f; --warn-bg:#fef9e7; --ok:#1e8449; --ok-bg:#eafaf1; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:var(--bg); color:var(--ink); padding:16px; }
+    .wrap { max-width: 520px; margin: 0 auto; }
+    .banner { background:#fff3cd; border:1px solid #ffe08a; color:#664d03; border-radius:10px; padding:10px 12px; font-size:12px; margin-bottom:14px; font-weight:600; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px; margin-bottom:12px; box-shadow:0 1px 2px rgba(0,0,0,.04); }
+    h1 { font-size:20px; margin:0 0 4px; }
+    h2 { font-size:15px; margin:0 0 8px; }
+    p.sub { color:var(--muted); font-size:13px; margin:0 0 12px; }
+    .meta { display:flex; justify-content:space-between; font-size:12px; color:var(--muted); margin-bottom:4px; }
+    .amt { font-weight:700; color:var(--ink); }
+    .opt { display:block; border:1px solid var(--line); border-radius:10px; padding:9px 10px; margin-top:7px; font-size:13px; cursor:pointer; }
+    .opt input { margin-right:8px; }
+    .opt.sel { border-color:var(--accent); background:#ebf5fb; }
+    .row { display:flex; justify-content:space-between; padding:6px 0; border-bottom:1px solid #eef1f2; font-size:14px; }
+    .row:last-child { border-bottom:none; }
+    .badge { display:inline-block; font-size:11px; font-weight:700; padding:3px 8px; border-radius:999px; }
+    .badge.warn { background:var(--warn-bg); color:var(--warn); }
+    .badge.ok { background:var(--ok-bg); color:var(--ok); }
+    .btn { background:var(--accent); color:#fff; border:none; border-radius:10px; padding:9px 14px; font-size:13px; cursor:pointer; margin-top:10px; }
+    .foot { font-size:11px; color:var(--muted); text-align:center; margin-top:10px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="banner">SYNTHETIC DATA ONLY — Step 14 Prototype Prop. No login, no database, no real customer data, no API calls.</div>
+    <section class="card">
+      <h1>Monthly Close Check (Sample)</h1>
+      <p class="sub">7 lines already matched automatically (2026-11). Answer these 3 unclear items to update your draft profit:</p>
+      <div id="items"></div>
+      <button class="btn" id="resetBtn" type="button">Reset choices</button>
+    </section>
+
+    <section class="card" aria-live="polite">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+        <h2 style="margin:0;">Draft Monthly Summary</h2>
+        <span id="statusBadge" class="badge warn">Needs human review</span>
+      </div>
+      <div class="row"><span>Matched COD revenue</span><strong id="rev">PKR 0.00</strong></div>
+      <div class="row"><span>Confirmed business expenses</span><strong id="exp">PKR 0.00</strong></div>
+      <div class="row"><span>Draft net profit (before review)</span><strong id="profit">PKR 0.00</strong></div>
+      <div class="row"><span>Owner drawings (excluded from profit)</span><strong id="draw">PKR 0.00</strong></div>
+      <div class="row"><span>Held for human review</span><strong id="held">PKR 0.00</strong></div>
+      <p id="heldNote" class="sub" style="margin:10px 0 0;"></p>
+    </section>
+
+    <p class="foot">Exact integer-paisa math · Draft prototype only (not tax or accounting advice).</p>
+  </main>
+
+  <script>
+    // Identical synthetic sample to synthetic-cases.json (1 PKR = 100 paisa).
+    const DATA = {
+      revenuePaisa: 22000000,      // PKR 220,000.00
+      baseExpensePaisa: 13925000,  // PKR 139,250.00
+      unclear: [
+        {
+          id: "SYN-08",
+          date: "2026-11-21",
+          label: "PostEx deduction: -PKR 4,800 (2 refused parcels + weight diff)",
+          amountPaisa: 480000,
+          question: "Did the courier refund or adjust this deduction later, or is it an unrecovered fee?",
+          options: [
+            { id: "unrecovered_rto", label: "Unrecovered return/RTO fee (business expense)" },
+            { id: "temp_delay", label: "Temporary delay — expect payout next cycle (hold for review)" },
+            { id: "unsure", label: "Not sure yet (hold for human review)" }
+          ]
+        },
+        {
+          id: "SYN-09",
+          date: "2026-11-24",
+          label: "Cash paid to pickup rider — PKR 5,000 (NO receipt)",
+          amountPaisa: 500000,
+          question: "What was this PKR 5,000 cash payout for?",
+          options: [
+            { id: "business_unreceipted", label: "Packaging/rider expense (no receipt — hold for review)" },
+            { id: "owner_draw", label: "Personal cash taken out (Owner Drawings — NOT expense)" },
+            { id: "unsure", label: "Not sure yet (hold for human review)" }
+          ]
+        },
+        {
+          id: "SYN-10",
+          date: "2026-11-26",
+          label: "Bank transfer: School fee payment — PKR 18,500",
+          amountPaisa: 1850000,
+          question: "This came from the same bank account. Is it a personal expense or business expense?",
+          options: [
+            { id: "owner_draw", label: "Personal / family (Owner Drawings — excluded from profit)" },
+            { id: "mixed_review", label: "Mixed / unsure (hold for human review — NEVER auto-deduct)" },
+            { id: "unsure", label: "Not sure yet (hold for human review)" }
+          ]
+        }
+      ]
+    };
+
+    const answers = {};
+    const fmt = (p) => {
+      const sign = p < 0 ? "-" : "";
+      const abs = Math.abs(p);
+      return `${sign}PKR ${Math.floor(abs / 100).toLocaleString("en-US")}.${String(abs % 100).padStart(2, "0")}`;
+    };
+
+    function render() {
+      const itemsEl = document.getElementById("items");
+      itemsEl.innerHTML = "";
+      DATA.unclear.forEach((item) => {
+        const box = document.createElement("div");
+        box.style.marginTop = "14px";
+        box.innerHTML = `<div class="meta"><span>${item.id} · ${item.date}</span><span class="amt">${fmt(item.amountPaisa)}</span></div><div style="font-size:13px;font-weight:600;">${item.label}</div><div style="font-size:12px;color:#566573;margin-top:2px;">${item.question}</div>`;
+        item.options.forEach((opt) => {
+          const lbl = document.createElement("label");
+          lbl.className = "opt" + (answers[item.id] === opt.id ? " sel" : "");
+          const inp = document.createElement("input");
+          inp.type = "radio";
+          inp.name = item.id;
+          inp.checked = answers[item.id] === opt.id;
+          inp.onchange = () => { answers[item.id] = opt.id; render(); };
+          lbl.appendChild(inp);
+          lbl.appendChild(document.createTextNode(opt.label));
+          box.appendChild(lbl);
+        });
+        itemsEl.appendChild(box);
+      });
+
+      let exp = DATA.baseExpensePaisa;
+      let draw = 0;
+      let held = 0;
+      const heldIds = [];
+      DATA.unclear.forEach((item) => {
+        const c = answers[item.id];
+        if (c === "unrecovered_rto") exp += item.amountPaisa;
+        else if (c === "owner_draw") draw += item.amountPaisa;
+        else { held += item.amountPaisa; heldIds.push(item.id); }
+      });
+
+      document.getElementById("rev").textContent = fmt(DATA.revenuePaisa);
+      document.getElementById("exp").textContent = fmt(exp);
+      document.getElementById("profit").textContent = fmt(DATA.revenuePaisa - exp);
+      document.getElementById("draw").textContent = fmt(draw);
+      document.getElementById("held").textContent = fmt(held);
+      const badge = document.getElementById("statusBadge");
+      const note = document.getElementById("heldNote");
+      if (heldIds.length === 0) {
+        badge.className = "badge ok";
+        badge.textContent = "Ready for draft close";
+        note.textContent = "All unclear items classified. Personal drawings stay excluded from profit.";
+      } else {
+        badge.className = "badge warn";
+        badge.textContent = "Needs human review";
+        note.textContent = `Held items (${heldIds.join(", ")}) are NEVER auto-expensed.`;
+      }
+    }
+
+    document.getElementById("resetBtn").onclick = () => {
+      Object.keys(answers).forEach((k) => delete answers[k]);
+      render();
+    };
+    render();
+  </script>
+</body>
+</html>
