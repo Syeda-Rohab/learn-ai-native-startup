@@ -74,3 +74,23 @@
   - **Q9 (softened tax phrasing):** Avoided freezing rapport right before **Q11** referral ask.
   - **Q10 (open closer):** Surfaced **off-portal size exchanges** breaking the Sheet.
 - **Remaining Step 12 Interviewer Tips (no guide rewrite needed):** (1) Split DM-admin hours from payout-reconciliation hours inside `Q2`; (2) Ask for one anonymized sample file after the call to verify `Q6` verbal fallback; (3) Log CSV vs. PDF availability **per courier** inside `Q5`.
+
+---
+
+## External Session Note — AI-Assisted Fictional Practice (`2027-01-01`, Founder-Reported — Transcript Not in Repo)
+
+> **STRICT HONESTY & INTEGRITY BANNER:**
+> - **Label:** **`AI-assisted fictional practice`** *(external ChatGPT session reported by founder on `2027-01-01`).*
+> - **NOT** a real customer interview. **NOT** independently verified human rehearsal in this repository *(external ChatGPT transcript is not accessible here; **0 rows** added to `discovery-tracker.csv`).*
+> - **No invented answers or quotes:** Below summarizes only the **guide v2.1 practice outline** (not a transcript of unverified replies).
+
+| Practice Stage | Guide v2.1 Reference Practised *(Outline Only — Not a Verified Transcript)* | Follow-Up / Example Guardrails |
+| --- | --- | --- |
+| **Opening & Consent** | [`consent.md`](consent.md): who you are (independent academy founder), learning-only (no pitch, no tax/legal advice), anonymized notes (`I-01`), skip/stop control, separate optional recording permission | Default **notes only** (`no recording`); `<45s` delivery |
+| **Warm-Up (1–2)** | Last month's dispatched parcel count & couriers; who handles orders, tracking, and bank SMS | Screens exact cohort (`<30` / `30–49` / `50–500` / `501–1,500` / `>1,500`) |
+| **Core Past-Tense (`Q1`–`Q9`)** | `Q1` last payout walkthrough · `Q2` last-month hours · `Q3` 90-day short payout + **recovery check** · `Q4` 60-day real profit · `Q5` 60-day Excel/CSV per courier · `Q6` past file sharing + fallback *(stated-only)* · `Q7` 6-month paid help · `Q8` unprompted tools tried/dropped · `Q9` optional softened tax line | No pitching; separate **temporary delay** vs. **unrecovered loss** (`RA-3`) and **DM-admin** vs. **payout-checking** hours (`Q2`) |
+| **Deflection Probes (1–3)** | **Probe 1** (*"mostly fine"* → last time it wasn't) · **Probe 2** (*"I'd use it"* → last-30-day time/money spent) · **Probe 3** (*"just bank SMS"* → separating delivered vs. RTO vs. missing) | Non-judgemental curiosity — never quiz or scold |
+| **Closing (`Q10`–`Q11`)** | `Q10` *"What did I forget to ask?"* · `Q11` optional referral ask | Record any referred contact **outside Git** |
+
+- **Part 6 checklist status (`interview-guide.md`):** **`0` of `12` marked complete** *(remains `[ ]` pending until independently performed/verified — no checkboxes ticked from an inaccessible external chat).*
+- **Genuine takeaways:** Existing founder-approved Step 11 reflections remain recorded verbatim in `step-11-plan-customer-discovery/NOTES.md`; any additional session-specific takeaways from the external ChatGPT session remain **pending founder entry** (not fabricated).

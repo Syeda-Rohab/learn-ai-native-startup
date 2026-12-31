@@ -7,8 +7,8 @@
 - **Real interviews / bookings / outreach list status:** **NOT YET HAPPENED (0 sent, 0 booked, 0 interviewed).** Outreach list with real names/handles must stay **outside this Git repository** once Step 12 starts.
 - **Rehearsal & evidence categories *(kept strictly separate)*:**
   - **AI mock interview simulations (`rehearsal-simulation.md`):** **Verified in repo** — Simulation #1 (`2026-12-31`, guide v2) & Simulation #2 (`2027-01-01`, guide v2.1); **strictly fictional AI simulations, NOT real evidence, `0` rows added to `discovery-tracker.csv`**. All 8 founder-approved wording tweaks applied to `interview-guide.md` v2.1.
-  - **ChatGPT-assisted founder practice *(external session reported by founder)*:** **NOT independently verified in this repo** — this environment has no access to external ChatGPT chats and no transcript is stored here. Not counted as verified human rehearsal or real customer evidence.
-  - **Independently verified human rehearsal (`interview-guide.md` Part 6):** **PENDING** (0 of 12 Part 6 checkboxes checked; no recorded date/format/takeaways in repo).
+  - **ChatGPT-assisted founder practice (`AI-assisted fictional practice`, `2027-01-01`):** Founder reported an external ChatGPT-assisted fictional practice covering the v2.1 outline (consent, `Warm-Up 1–2`, `Q1`–`Q11`, `Probes 1–3`, closing — summary note added to [rehearsal-simulation.md](../venture/docs/discovery/rehearsal-simulation.md)). **Format:** `AI-assisted fictional practice` (external chat; **transcript not accessible or independently verified in this repo**). **Not** a real customer interview or independently verified human rehearsal. **Session-specific takeaways:** pending founder entry *(not fabricated; see approved `Reflection` lines below for confirmed Step 11 takeaways: past experiences over future promises, neutral non-biased questions, privacy/consent as core).*
+  - **Independently verified human rehearsal (`interview-guide.md` Part 6):** **PENDING (`0` of `12` checkboxes checked).**
   - **Actual real-customer interviews (Step 12):** **0 sent, 0 booked, 0 interviewed** (`discovery-tracker.csv` has `0` data rows).
 
 ## What I did
