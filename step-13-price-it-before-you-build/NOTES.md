@@ -16,7 +16,7 @@ Done when: `venture/toolkit/cost-model/` has `SPEC.md`, `model.ts`, and passing 
 - Real Step 12 interview quotes (`quoted` buyer spend today — currently **`unknown`**).
 - Timed human review minutes from real pilots (`measured` — currently **`guessed`: `45 min`**).
 - Founder price decision logged in `venture/docs/decision-log.md` after co-founder negotiation (prompt 5).
-- Practice questions (`11` official Qs), `What I would do differently`, `Gilsdorf` final round, and `Reflection`.
+- `What I would do differently`, `Gilsdorf` final round, and `Reflection`. *(Official practice questions verified: `10 of 11` below.)*
 
 ## Gilsdorf grades (pre-evidence technical check — capped pending quotes & pilot timing)
 - **Model correctness & label honesty:** **9/10** *(6/6 tests pass, strict `tsc` exit `0`, `recorded_fixture_not_live` properly labelled `guessed`, independent Python audit matched every figure; capped until `quoted` spend & `measured` review min arrive).*
@@ -25,8 +25,8 @@ Done when: `venture/toolkit/cost-model/` has `SPEC.md`, `model.ts`, and passing 
 ___ *(founder to write)*
 
 ## Practice questions
-Practice: ___ / 11 *(11 official questions in `step-13-price-it-before-you-build/README.md`)*
-Missed: ___
+Practice: 10 of 11 (1 A, 2 B D, 3 C, 4 B, 5 A, 6 C, 7 D, 8 B, 9 C, 10 A, 11 B)
+Missed: 11 (Domain 7, 7.1, re-read What you will build)
 
 ## Reflection
 - What I learned: ___
