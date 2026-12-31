@@ -1,6 +1,6 @@
 # Interview Guide — Ledger Desk (Step 11)
 
-*Status: **AUDITED PLAN — ZERO INTERVIEWS CONDUCTED YET** (`2026-12-31`). Strictly **no pitch** during discovery interviews. Do not mention "Ledger Desk", "AI worker", "KSoR", or software pricing until the interview ends (and only if the person asks what you are researching).*
+*Status: **AUDITED PLAN v2.1 — ZERO INTERVIEWS CONDUCTED YET** (`2027-01-01`: 8 founder-approved post-rehearsal wording tweaks applied; Part 1 v1 hand-draft & Part 2 audit table preserved intact). Strictly **no pitch** during discovery interviews. Do not mention "Ledger Desk", "AI worker", "KSoR", or software pricing until the interview ends (and only if the person asks what you are researching).*
 
 ---
 
@@ -52,13 +52,13 @@
 | --- | --- | --- | --- |
 | **Q1** | *"Walk me through the last time a courier settlement landed in your bank account. How did you check it from start to finish?"* | **RA-1** | Specific steps, tools/portals opened, bank SMS vs. CSV sheet, delays. |
 | **Q2** | *"Think back to the last full calendar month. Roughly how many hours did you spend checking courier payouts, returns, or profit — and which step took longest?"* | **RA-1** | Concrete hour estimate (`>= 4 hrs/mo` vs. `< 1 hr/mo`) + specific bottleneck. |
-| **Q3** | *"Tell me about the last time a courier payout looked short, late, or had a deduction or RTO charge you didn't expect. When was it, roughly how much was the gap, and what happened?"* | **RA-1, RA-3** | Exact timing (last 60–90 days), PKR amount (`>= PKR 10,000`? or `PKR 0`?), courier ticket outcome. |
-| **Q4** | *"In the last 60 days, when was the last time you wanted to know your actual net profit after returns, delivery fees, packaging, ads, and garment cost? How long did it take you to figure out — or could you?"* | **RA-1** | Whether they know net profit within 15 minutes, guess from bank balance, or never calculate it. |
-| **Q5** | *"Where do your order list, courier payout files, returns, and bank credits each live today? Have you ever downloaded a CSV or Excel sheet from a courier portal?"* | **RA-2** | Confirms whether exportable CSVs actually exist in their workflow vs. mobile-only screenshots. |
-| **Q6** | *"The last time you asked someone — a cousin, VA, freelancer, or accountant — to help check your orders or accounts, what files did you actually send them? Was there anything you refused to share?"* | **RA-2** | Actual past sharing behaviour vs. hard refusal (bank logins, customer phone lists, CNIC/tax info). |
+| **Q3** | *"In the last 90 days, did a courier payout ever look short, late, or have a deduction or RTO charge you didn't expect? If yes, when was it, roughly how much was the gap — and did you ever get that money back?"* | **RA-1, RA-3** | Exact timing (90-day window), PKR amount (`>= PKR 10,000`? or `PKR 0`?), and **unrecovered loss vs. temporary delay**. |
+| **Q4** | *"In the last 60 days, when was the last time you wanted to know your real profit after all your costs — like returns, courier fees, ads, and fabric? How long did it take, or did you end up estimating?"* | **RA-1** | Whether they know real profit within 15 minutes, estimate from bank balance, or never calculate it. |
+| **Q5** | *"Where do your orders, courier payouts, returns, and bank deposits live today? And in the last 60 days, have you downloaded an Excel or CSV sheet from a courier portal?"* | **RA-2** | Confirms whether active **recent** exportable sheets exist vs. mobile-only screenshots. |
+| **Q6** | *"The last time you asked anyone to help check your orders or accounts, what files did you actually send — and what did you refuse to share? (If you've never asked anyone: if an outsider offered to help check one month of payouts, what would you refuse to send vs. share with customer names/phones removed?)"* | **RA-2** | Strong past sharing behaviour vs. hard refusal (score fallback separately as weaker stated willingness). |
 | **Q7** | *"In the last six months, have you paid anyone — a munshi, freelancer, accountant, or app — to track your orders, courier payouts, or accounts? Roughly how much did you pay, and why did you keep or stop using them?"* | **RA-3** | Actual PKR spent (`>= PKR 5,000/mo`? `PKR 0`?) and what broke or worked. |
-| **Q8** | *"What apps, Excel sheets, khata apps (like DigiKhata/CreditBook), or Shopify tools (like ShipOps/Courierify/EcoChamp) have you tried in the last year? Which ones did you stop using, and why?"* | **RA-1, Competitors** | Real switching friction and complaints in their own words (feeds Step 10 competitor gaps). |
-| **Q9** | *"Have you had to deal with any FBR withholding or tax notice on courier payments in the last 6 months — or did you leave taxes aside?"* | **RA-1, Trends** | Tests whether Finance Act 2025 withholding actually hits small sellers yet or stays invisible. |
+| **Q8** | *"What apps, sheets, notebooks, or courier tools have you tried in the last year to keep track of orders or money? Which ones did you stop using, and why?"* *(Drop brand examples only if they draw a blank — Shopify tools only for Shopify stores.)* | **RA-1, Competitors** | Organic recall of switching friction and complaints (feeds Step 10 competitor gaps). |
+| **Q9** | *"Have you noticed any tax deduction cut on your courier payouts in the last 6 months, or is tax stuff not really on your radar yet?"* *(Optional — skip if rapport feels guarded before Q11 referral ask.)* | **RA-1, Trends** | Tests whether Finance Act 2025 withholding actually hits small sellers yet or stays invisible. |
 
 ### Closing & Permission *(4 minutes)*
 10. *"What did I forget to ask about tracking your orders, payouts, or profit?"*
@@ -76,9 +76,9 @@
 1. **When they say *"Oh, it's mostly fine / manageable"*:**
    - **Probe:** *"When was the last time it wasn't fine — even a small delay or confusing deduction? Walk me through what happened."*
 2. **When they say *"Yeah, I'd definitely use something like that"* or *"It sounds really useful"*:**
-   - **Probe:** *"Hold on — forget any new tool. Looking at the last 30 days, what did you actually spend time or money on to deal with this? If nothing, tell me why it wasn't urgent enough."*
+   - **Probe:** *"That's helpful to hear — leaving any new tool aside for a second, in the last 30 days did you actually spend any time or money trying to fix this? And if not, what made it low-priority?"*
 3. **When they say *"I just check my bank app"* (bonus concrete probe):**
-   - **Probe:** *"How do you tell the difference between last week's delivered orders, a deducted RTO charge, and a missing parcel in that bank SMS?"*
+   - **Probe:** *"Out of curiosity, when that bank SMS comes in, how do you tell apart delivered orders, an RTO deduction, and any missing parcel?"*
 
 ---
 

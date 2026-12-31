@@ -3,9 +3,9 @@
 **Done when:** `target-profile.md`, `interview-guide.md` (with hand-draft v1, explicit bias audit table, accepted rewrites, and 3 deflection probes), `outreach.md`, and `consent.md` live in `venture/docs/discovery/`, `venture/evidence/discovery-tracker.csv` has headers only with zero PII columns and zero fake rows, Step 11 checks pass with zero secrets/PII, and real discovery execution stays honestly marked pending Step 12.
 
 - **Route:** On my own (solo founder, strict `$0` budget)
-- **Hours:** ___ *(founder to fill honestly)*
+- **Hours:** 45 minutes
 - **Real interviews / bookings / outreach list status:** **NOT YET HAPPENED (0 sent, 0 booked, 0 interviewed).** Outreach list with real names/handles must stay **outside this Git repository** once Step 12 starts.
-- **Interview rehearsal status:** **Pending founder run** *(see Step 11 prompt 5 — rehearse against a sceptical owner role before calling real sellers).*
+- **Interview rehearsal status:** **AI simulation completed `2026-12-31`** (documented in [rehearsal-simulation.md](../venture/docs/discovery/rehearsal-simulation.md) — **strictly labelled AI simulation, NOT real customer evidence, 0 rows added to `discovery-tracker.csv`**; all **8 wording tweaks approved by founder and applied to `interview-guide.md` v2.1 on `2027-01-01`**). **Real human rehearsal/interviews still pending.**
 
 ## What I did
 - Created [target-profile.md](../venture/docs/discovery/target-profile.md): two prioritized personas (Persona 1: solo/micro-brand Pakistani online clothing COD owners, 50–500 orders/mo — reach 8–10 first; Persona 2: part-time bookkeepers/small CAs serving e-commerce — reach 2–4 second), Pakistani online & in-person gathering places, screening questions, and explicit exclusion list to avoid false positives. Zero real names or companies.
@@ -23,14 +23,14 @@
 - **Privacy & tracker hygiene:** **9/10** *(separate recording consent, headers-only zero-PII CSV, real list explicitly kept outside Git; capped only because founder has not yet executed real Step 12 debriefs).*
 
 ## What I would do differently
-___ *(founder to write in her own words)*
+Main interview guide banane se pehle target customer profile ko aur clearly define karti. Questions ko past experiences par focus karti aur outreach se pehle consent aur privacy ka proper plan tayyar karti.
 
 ## Practice questions
 *Official Step 11 README has **10 practice questions** (Q4 says Choose two; answered all 10 before viewing answers).*
 Practice: 8 of 10 (1 A, 2 C, 3 B, 4 A D, 5 C, 6 B, 7 D, 8 A, 9 B, 10 D)
 Missed: 9 (Domain 2, 2.4, re-read Key concepts), 10 (Domain 2, 2.4, re-read Key concepts)
 
-## Reflection *(founder to write 3 lines in her own words)*
-- **What I learned:** ___
-- **What was hard and how I got past it:** ___
-- **What I will learn next on your own:** ___
+## Reflection
+- **What I learned:** Customer se future promises ke bajaye past experiences poochne chahiye.
+- **What was hard and how I got past it:** Interview questions neutral hone chahiye taake biased answers na milen.
+- **What I will learn next on your own:** Customer ki privacy aur consent discovery process ka zaroori hissa hain.
