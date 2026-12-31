@@ -21,7 +21,7 @@ Done when: `solution-concept.md` names the single core interaction (plus a v2 up
 - Run **5 real consented sessions** (`P1`–`P5`) using `venture/prototype/index.html` + `consent.md`.
 - Record observed behaviour vs. opinions in `prototype-sessions.md`.
 - Write **`solution-concept.md` v2** with >=1 change that came from watching real users.
-- Practice questions (`10` official Qs), decision log entry, `What I would do differently`, `Gilsdorf` grades, and `Reflection`.
+- Decision log entry, `What I would do differently`, `Gilsdorf` grades, and `Reflection`. *(Official practice questions verified: `7 of 10` below.)*
 
 ## Gilsdorf grades (pre-session technical check — capped pending 5 real sessions)
 - **Prop scope, parity & safety:** **9/10** *(zero DB/login/API/CDN, exact integer paisa, automated `index.html` ↔ `synthetic-cases.json` parity & zero-URL test, `7/7` tests + strict `tsc` exit `0`, accessible `<fieldset>` + progress counter; capped until 5 real sessions reshape v2).*
@@ -30,8 +30,8 @@ Done when: `solution-concept.md` names the single core interaction (plus a v2 up
 ___ *(founder to write)*
 
 ## Practice questions
-Practice: ___ / 10 *(10 official questions in `step-14-the-prototype-as-a-prop/README.md`)*
-Missed: ___
+Practice: 7 of 10 (1 B, 2 C, 3 A, 4 B C, 5 B, 6 A, 7 D, 8 B, 9 B, 10 B)
+Missed: 4 (Domain 2, 2.4, re-read Key concepts), 8 (Domain 2, 2.4, re-read Key concepts), 9 (Domain 2, 2.4, re-read Key concepts)
 
 ## Reflection
 - What I learned: ___
