@@ -78,4 +78,54 @@ test("5. rejects non-integer or negative paisa amounts", () => {
       {},
     ),
   );
+  assert.throws(() =>
+    computeDraftClose(
+      {
+        autoMatched: [],
+        unclear: [
+          {
+            id: "BAD-NEG",
+            date: "2026-11-01",
+            label: "Negative paisa",
+            amountPaisa: -100,
+            question: "?",
+            options: [],
+          },
+        ],
+      },
+      {},
+    ),
+  );
+});
+
+test("6. switching an item back to unsure immediately re-holds it for human review", () => {
+  const res = computeDraftClose(dataset, {
+    "SYN-08": "unrecovered_rto",
+    "SYN-09": "unsure",
+    "SYN-10": "owner_draw",
+  });
+  assert.equal(res.heldForReviewPaisa, 500_000);
+  assert.deepEqual(res.heldItemIds, ["SYN-09"]);
+  assert.equal(res.status, "needs_human_review");
+  assert.equal(res.reconciliationCheckPassed, true);
+});
+
+test("7. index.html stays offline (zero external URLs) and synced verbatim with synthetic-cases.json", () => {
+  const html = fs.readFileSync(new URL("./index.html", import.meta.url), "utf-8");
+  assert.equal(/https?:\/\//i.test(html), false, "index.html must not contain external URLs");
+  assert.ok(html.includes("revenuePaisa: 22000000"), "revenuePaisa must match autoMatched sum");
+  assert.ok(html.includes("baseExpensePaisa: 13925000"), "baseExpensePaisa must match autoMatched expenses");
+  for (const item of dataset.unclear) {
+    assert.ok(html.includes(`id: "${item.id}"`), `missing id ${item.id}`);
+    assert.ok(html.includes(`date: "${item.date}"`), `missing date ${item.date}`);
+    assert.ok(html.includes(`label: ${JSON.stringify(item.label)}`), `label drift on ${item.id}`);
+    assert.ok(html.includes(`amountPaisa: ${item.amountPaisa}`), `amount drift on ${item.id}`);
+    assert.ok(html.includes(`question: ${JSON.stringify(item.question)}`), `question drift on ${item.id}`);
+    for (const opt of item.options) {
+      assert.ok(
+        html.includes(`{ id: "${opt.id}", label: ${JSON.stringify(opt.label)} }`),
+        `option drift on ${item.id}.${opt.id}`,
+      );
+    }
+  }
 });

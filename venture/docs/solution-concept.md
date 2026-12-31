@@ -17,3 +17,8 @@ Ledger Desk closes the monthly books for small Pakistani online clothing brands 
 - No AI API calls (zero cost, zero latency, zero hallucinated numbers).
 - No tax filing, FBR rate calculations, or full 23-module ERP screens.
 - **Strictly synthetic data only** (`10` made-up Pakistani clothing COD rows, `7` pre-matched + `3` unclear).
+
+## Planned v2 Update Log *(Empty Until Real Sessions `P1`–`P5` Complete)*
+| Date | Change Made to v1 | Triggering Observed Behaviour (`P1`–`P5`) | Evidence Link |
+| --- | --- | --- | --- |
+| *(pending)* | *(none yet — do NOT invent changes before watching 5 real users)* | *(pending)* | [`prototype-sessions.md`](../evidence/prototype-sessions.md) |
