@@ -88,3 +88,27 @@
 - **Separate quotes from interpretation:** put exact short phrases (including Urdu/Roman Urdu words like *"payout short aaya"*, *"RTO kat gaya"*) in quotes, and mark summaries as paraphrased.
 - **Actively log contradictory evidence:** create a *"Challenged / Disconfirming"* box on every debrief — if a seller says *"I spend 30 minutes a month and lost PKR 0"*, write it **at full weight** beside the kill criteria (`RA-1 <5/10`, `RA-2 <4/10`, `RA-3 <3/10`). Never cherry-pick "yes" interviews.
 - **Zero fake data:** never run or record mock AI rehearsals inside `venture/evidence/discovery-tracker.csv`.
+
+---
+
+## Part 6 — Founder Human Rehearsal Checklist *(Ready to Run — Still PENDING)*
+
+*Use this 15-minute checklist to complete Step 11 prompt 5 yourself (either with a friend/peer playing a busy clothing seller, or pasting Step 11 prompt 5 into a fresh AI session and **asking the questions yourself**). **Do NOT check these off until you actually run it.***
+
+### Before You Start (2 minutes)
+- [ ] Read **consent script** (`consent.md`) aloud once so it takes under 45 seconds.
+- [ ] Open a blank scratchpad **outside** `discovery-tracker.csv` (never log rehearsals in the tracker).
+- [ ] Set a **20-minute timer** (round 1 test: keep `Q1`–`Q7` must-ask, `Q8`–`Q9` brief/optional).
+
+### During the Rehearsal (12 minutes — Ask in Your Own Voice, No Pitch!)
+- [ ] Screen with `Warm-Up 1` & `Warm-Up 2` (record order-volume band: `<30` / `30–49` / `50–500` / `501–1,500` / `>1,500`).
+- [ ] Ask `Q1` using **"payout"** (not "settlement") — if they say *"just bank SMS"*, test **Probe 3**.
+- [ ] Ask `Q2` and **separate** DM-order entry time from payout/profit checking time.
+- [ ] Ask `Q3` and check **whether they got the money back** (*unrecovered loss* vs. *temporary cashflow delay*).
+- [ ] Ask `Q4` ("real profit"), `Q5` (60-day Excel/CSV **per courier**), `Q6` (past sharing + fallback labelled *stated-only*), and `Q7` (monthly vs. one-time PKR spend).
+- [ ] Ask `Q8` **without naming tools first**; keep `Q9` light/optional before `Q10` and `Q11`.
+- [ ] If they say *"mostly fine"* or *"I'd definitely use it"*, fire **Probe 1** or **Probe 2** without pitching.
+
+### After the Rehearsal (2 minutes)
+- [ ] Note any question where you accidentally pitched, asked about the future, or sounded judgemental.
+- [ ] Confirm with the founder in `step-11-plan-customer-discovery/NOTES.md`: date completed, format (human peer vs. live AI prompt-5 session), and 1–2 takeaways. *(Only then tag `step-11-done`!)*
