@@ -17,8 +17,13 @@
     .meta { display:flex; justify-content:space-between; font-size:12px; color:var(--muted); margin-bottom:4px; }
     .amt { font-weight:700; color:var(--ink); }
     .opt { display:block; border:1px solid var(--line); border-radius:10px; padding:9px 10px; margin-top:7px; font-size:13px; cursor:pointer; }
+    .opt:focus-within { outline:2px solid var(--accent); outline-offset:1px; }
     .opt input { margin-right:8px; }
     .opt.sel { border-color:var(--accent); background:#ebf5fb; }
+    fieldset { border:none; padding:0; margin:14px 0 0; }
+    legend { padding:0; width:100%; }
+    .prog { font-size:12px; font-weight:700; color:var(--accent); margin-bottom:6px; }
+    @media print { .btn, .banner { display:none; } body { background:#fff; } .card { box-shadow:none; } }
     .row { display:flex; justify-content:space-between; padding:6px 0; border-bottom:1px solid #eef1f2; font-size:14px; }
     .row:last-child { border-bottom:none; }
     .badge { display:inline-block; font-size:11px; font-weight:700; padding:3px 8px; border-radius:999px; }
@@ -34,6 +39,7 @@
     <section class="card">
       <h1>Monthly Close Check (Sample)</h1>
       <p class="sub">7 lines already matched automatically (2026-11). Answer these 3 unclear items to update your draft profit:</p>
+      <div class="prog" id="progress" aria-live="polite">0 of 3 answered</div>
       <div id="items"></div>
       <button class="btn" id="resetBtn" type="button">Reset choices</button>
     </section>
@@ -110,9 +116,8 @@
       const itemsEl = document.getElementById("items");
       itemsEl.innerHTML = "";
       DATA.unclear.forEach((item) => {
-        const box = document.createElement("div");
-        box.style.marginTop = "14px";
-        box.innerHTML = `<div class="meta"><span>${item.id} · ${item.date}</span><span class="amt">${fmt(item.amountPaisa)}</span></div><div style="font-size:13px;font-weight:600;">${item.label}</div><div style="font-size:12px;color:#566573;margin-top:2px;">${item.question}</div>`;
+        const box = document.createElement("fieldset");
+        box.innerHTML = `<legend><div class="meta"><span>${item.id} · ${item.date}</span><span class="amt">${fmt(item.amountPaisa)}</span></div><div style="font-size:13px;font-weight:600;">${item.label}</div><div style="font-size:12px;color:#566573;margin-top:2px;">${item.question}</div></legend>`;
         item.options.forEach((opt) => {
           const lbl = document.createElement("label");
           lbl.className = "opt" + (answers[item.id] === opt.id ? " sel" : "");
@@ -139,6 +144,8 @@
         else { held += item.amountPaisa; heldIds.push(item.id); }
       });
 
+      const answeredCount = DATA.unclear.filter((item) => Boolean(answers[item.id])).length;
+      document.getElementById("progress").textContent = `${answeredCount} of ${DATA.unclear.length} answered`;
       document.getElementById("rev").textContent = fmt(DATA.revenuePaisa);
       document.getElementById("exp").textContent = fmt(exp);
       document.getElementById("profit").textContent = fmt(DATA.revenuePaisa - exp);

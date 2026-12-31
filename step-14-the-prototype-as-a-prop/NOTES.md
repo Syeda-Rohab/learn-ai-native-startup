@@ -12,7 +12,7 @@ Done when: `solution-concept.md` names the single core interaction (plus a v2 up
   - `close-logic.test.ts` (Node 24 built-in tests — **`5/5` passed**, `222ms` + strict `tsc --noEmit` exit `0`).
   - `index.html` (mobile-first single-page interactive prop — runs offline in any browser with zero server/API/login).
   - `README.md` (10-second run guide + synthetic-only warning).
-- Created [prototype-sessions.md](../venture/evidence/prototype-sessions.md) (5-session observation script + empty anonymized `P1`–`P5` templates).
+- Created [prototype-sessions.md](../venture/evidence/prototype-sessions.md) (5-session script + empty anonymized `P1`–`P5` templates) and [prototype-predictions-template.md](../venture/evidence/prototype-predictions-template.md) (pre-session prediction table to fill before `P1`–`P5`).
 
 ## Pre-session predictions *(founder to fill BEFORE running P1–P5)*
 - ___
@@ -23,8 +23,8 @@ Done when: `solution-concept.md` names the single core interaction (plus a v2 up
 - Write **`solution-concept.md` v2** with >=1 change that came from watching real users.
 - Practice questions (`10` official Qs), decision log entry, `What I would do differently`, `Gilsdorf` grades, and `Reflection`.
 
-## Gilsdorf grades
-*(Pending 5 real sessions.)*
+## Gilsdorf grades (pre-session technical check — capped pending 5 real sessions)
+- **Prop scope, parity & safety:** **9/10** *(zero DB/login/API/CDN, exact integer paisa, `diffs: 0` vs `synthetic-cases.json`, `5/5` tests + strict `tsc` exit `0`, accessible `<fieldset>` + progress counter; capped until 5 real sessions reshape v2).*
 
 ## What I would do differently
 ___ *(founder to write)*
