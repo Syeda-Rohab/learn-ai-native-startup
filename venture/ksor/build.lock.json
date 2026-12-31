@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "build_id": "sha256:c34c17442f364f82544ca4e3fa49d0b809e92c129464ab8b929e95d6b3f79d86",
+  "build_id": "sha256:9bd4c8838e9ba58161e9853e0f889c8a664f5cf1c07a369a64e2dbe2486c0d2a",
   "ksor_version": "0.0.84",
   "okf": {
     "version": "0.2",
@@ -8,8 +8,8 @@
     "spec_sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101"
   },
   "source_commit": "b78b3050222effd1895276f7dbd051a7c18713fb",
-  "dirty": false,
-  "as_of": "2026-12-24T19:30:09.422Z",
+  "dirty": true,
+  "as_of": "2026-12-31T16:55:36.409Z",
   "drafts": "hidden",
   "instance_sha256": "f19a62a74e7e8682002bdc10e21547450f93177a6d9b09bd886b259cd4fe2914",
   "policy_sha256": "690270ee3fb3f008dd9dcb575bc558b127bead8b57c1ec1c315c70f595eab2a0",
@@ -33,7 +33,7 @@
   "documents": [
     {
       "path": "rules/01-wholly-and-exclusively-business.md",
-      "sha256": "13fe14e6b27d5c89533025911a8d925fb134d4355a46926967d73eeafdcaddfc",
+      "sha256": "79ff3dd8d304656a4fffab8083cb857050399c89fd64892a443cae063cdc8e77",
       "status": "draft",
       "audience": [
         "internal"
@@ -42,7 +42,7 @@
     },
     {
       "path": "rules/02-personal-expenses-disallowed.md",
-      "sha256": "8ddfea203cd36be8f0a9c9a32435803a517b787d888ea6ad2bea9c47eab91c60",
+      "sha256": "63e5656b213839fb3af326b687ddb8f7a73dd7050d71973b59b99e2aeb28c329",
       "status": "draft",
       "audience": [
         "internal"
@@ -51,7 +51,7 @@
     },
     {
       "path": "rules/03-mixed-cost-apportionment.md",
-      "sha256": "383d5298901eb8e3da33984275e6b654c598cb669cc8e927fb22f45c69b0d091",
+      "sha256": "f3f443112164b6e4bf2c1968b4a4f4ad011e66fcd3935e82e976fce49a24d2ec",
       "status": "draft",
       "audience": [
         "internal"
@@ -60,7 +60,7 @@
     },
     {
       "path": "rules/04-cash-expenditure-threshold.md",
-      "sha256": "42c5758ba0e25c61f24123abd7e68342c2f392f01da371280a88296260be4289",
+      "sha256": "de1c39cbe706291b15573c0473cb801fadf54f1f2d3f5a837956e0f25d1b9dad",
       "status": "draft",
       "audience": [
         "internal"
@@ -69,7 +69,7 @@
     },
     {
       "path": "rules/05-cash-salary-threshold.md",
-      "sha256": "8aadab0f867b611d07334d7e42aff51221186cfc82940b0a0396a41fcdc29ade",
+      "sha256": "d8a943a5fa59a8518a746774bdc230ea62cb463bac7094538db02aff4d29b580",
       "status": "draft",
       "audience": [
         "internal"
@@ -78,7 +78,7 @@
     },
     {
       "path": "rules/06-owner-drawings-not-expense.md",
-      "sha256": "01a637f4481baf9e733f5945573c776a932f95f7e451c6847a47313de8673f62",
+      "sha256": "8f4a39913986821551303b71ddfa1429d61cfdec483acb65c52cf180485f8cdc",
       "status": "draft",
       "audience": [
         "internal"
@@ -87,7 +87,7 @@
     },
     {
       "path": "rules/07-six-year-record-retention.md",
-      "sha256": "0e1a5f67a3cabee1ac66e50466c20ccd56fb797d8bba226d846c64994e4e1a1f",
+      "sha256": "b7cac8beda60568db2131af9781e36679e8db0d72a6be3e786751c6c23a41f9f",
       "status": "draft",
       "audience": [
         "internal"
@@ -96,7 +96,7 @@
     },
     {
       "path": "rules/08-unreceipted-vague-vendor-escalation.md",
-      "sha256": "dcee9d67d7649cb7cf8eed9bae055b03f6d1944e9424e7047f74ce4562b69731",
+      "sha256": "107b2aede8bcc8e3bf50f4d5d48f399c73ea34271ee640d7f619c267a37c41d4",
       "status": "draft",
       "audience": [
         "internal"
@@ -114,7 +114,7 @@
     },
     {
       "path": "rules/10-cod-settlement-gross-reconciliation.md",
-      "sha256": "cb0fb99c6f6275e0adc99750046aebc03eee5448f4a364d9b58d67411d88fe13",
+      "sha256": "dff19df97dd3eac0c506eb38e70482cfb874651b4522c2681f4befa5e06a4039",
       "status": "draft",
       "audience": [
         "internal"
@@ -141,7 +141,7 @@
     },
     {
       "path": "rules/13-customer-returns-and-refunds.md",
-      "sha256": "c3338153cad215009f0016dd0593982e8005414d353fa9c4d4da630d49280c39",
+      "sha256": "38a89ee5087f2b1ccb09d0b2bcf35acf729f87bc79eb806876099743797afebe",
       "status": "draft",
       "audience": [
         "internal"
@@ -150,7 +150,7 @@
     },
     {
       "path": "rules/14-cancelled-orders-no-revenue.md",
-      "sha256": "1224f65c876711ad8b49c4a7f775b0003a9712c07f5b54ff471ea313f4b3d25a",
+      "sha256": "ba7f5e1bf3df1108d9cf48301334c160383c446c4b2a96be7fcfa2202023a3bf",
       "status": "draft",
       "audience": [
         "internal"
@@ -159,7 +159,7 @@
     },
     {
       "path": "rules/15-prepaid-orders-revenue-timing.md",
-      "sha256": "32e0838c300de5bf69b4058a5e1e0a8fc583b924c5576121e72b902eb69120e3",
+      "sha256": "76ee6ca74eaf6066969b41ee3ad38578d0dbc39cbf8a4056b7500a29f45438bc",
       "status": "draft",
       "audience": [
         "internal"
@@ -177,7 +177,7 @@
     },
     {
       "path": "rules/17-direct-cogs-garments-packaging.md",
-      "sha256": "486ca1cb34166f0a783ee3baf93b71c8f9429b04e0711eeb02438466a706d833",
+      "sha256": "452f69de82e8df85691b1414f9cf7173a936a29b8a9c9d09f3e917210f537971",
       "status": "draft",
       "audience": [
         "internal"
@@ -186,7 +186,7 @@
     },
     {
       "path": "rules/18-marketing-ads-and-photography.md",
-      "sha256": "afe0df786cb457f15a1a765a2e47d285cceb5cac5e1eb211a3812dea7ba10d83",
+      "sha256": "f351c5555364cd90b3f5fa027a1b352fbbf4471ff2ca638827e2bd888ea21d72",
       "status": "draft",
       "audience": [
         "internal"
@@ -195,7 +195,7 @@
     },
     {
       "path": "rules/19-monthly-net-profit-formula.md",
-      "sha256": "9e348eb5ace7c44c8c4a5da3e3cf62859b368330c3fed28785a770d6fca7861c",
+      "sha256": "bf0e7d8de3d71c4f198ee0011b31f46e87cb412c2fa77192b3a73e026531874c",
       "status": "draft",
       "audience": [
         "internal"

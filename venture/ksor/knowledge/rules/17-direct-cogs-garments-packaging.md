@@ -6,7 +6,7 @@ status: draft
 order: 17
 sources:
   - id: src-rule-17
-    resource: "human:founder (draft rule note, 2026-12-24)"
+    resource: "https://www.ifrs.org"
     title: "Draft operational judgment & Step 2 demo CoA (verify against IAS 2 / SME inventory standard & Pakistani CA review)"
 ksor:
   owner: human:founder

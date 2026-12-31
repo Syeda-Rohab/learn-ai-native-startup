@@ -1,0 +1,7 @@
+order_id,dispatch_date,lifecycle_status,gross_cod_pkr,courier_fee_pkr,rto_fee_pkr,customer_refund_pkr,wht_153_2a_pkr,bank_payout_pkr,note
+SYN-ORD-01,2026-12-01,Delivered,4000.00,250.00,0.00,0.00,80.00,3670.00,Delivered COD (illustrative 2% ATL WHT under §153(2A))
+SYN-ORD-02,2026-12-02,Delivered,6000.00,300.00,0.00,0.00,120.00,5580.00,Delivered COD
+SYN-ORD-03,2026-12-03,Returned/RTO,3500.00,0.00,350.00,0.00,0.00,-350.00,Doorstep refusal; gross excluded from revenue; RTO fee booked to 5100
+SYN-ORD-04,2026-12-04,Delivered,5000.00,250.00,0.00,5000.00,100.00,4650.00,Delivered then refunded after return (refund 5200 tracked separately)
+SYN-ORD-05,2026-12-05,Cancelled,3000.00,0.00,0.00,0.00,0.00,0.00,Cancelled before dispatch; 0 revenue and 0 COGS
+SYN-ORD-06,2026-12-29,In Transit / Pending Settlement,4500.00,0.00,0.00,0.00,0.00,0.00,Open parcel at month-end; excluded from settled cash and sales

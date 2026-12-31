@@ -6,7 +6,7 @@ status: draft
 order: 13
 sources:
   - id: src-rule-13
-    resource: "human:founder (draft rule note, 2026-12-24)"
+    resource: "https://www.ifrs.org"
     title: "Draft accounting judgment & Step 2 demo CoA (verify against IFRS 15 / SME standard & Pakistani CA review)"
 ksor:
   owner: human:founder

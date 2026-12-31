@@ -6,7 +6,7 @@ status: draft
 order: 14
 sources:
   - id: src-rule-14
-    resource: "human:founder (draft rule note, 2026-12-24)"
+    resource: "https://www.ifrs.org"
     title: "Draft accounting judgment (verify against applicable revenue-recognition standard & Pakistani CA review)"
 ksor:
   owner: human:founder

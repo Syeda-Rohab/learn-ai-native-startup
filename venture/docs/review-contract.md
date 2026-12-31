@@ -7,7 +7,7 @@
 ## 1. Pass / Fail Checks (Deterministic — All Must Pass)
 
 1. **Tenant & source check:** Only this seller's own uploaded/redacted exports and receipts were used; zero data from another seller appears.
-2. **COD reconciliation balance:** Total courier gross COD collected − courier fees − RTO charges − returns − adjustments = bank settlement payout (any unexplained difference is flagged, never hidden).
+2. **COD reconciliation balance:** Total courier gross COD collected − courier fees − RTO charges − returns − WHT deducted at source − adjustments = bank settlement payout (courier WHT tracked separately, not inside `5100`; any unexplained difference is flagged, never hidden).
 3. **Order status completeness:** Every order in the period is accounted for as `Delivered`, `Returned/RTO`, `Cancelled`, or `In Transit / Pending Settlement`.
 4. **DR / CR sign sanity:** A credit inflow (`CR`, e.g., net settlement `GC-18`) is **never** posted to an expense account (`5xxx`).
 5. **Personal / equity wall:** Known personal spending (§21(h), e.g., `GC-20`) and unreceipted owner withdrawals (e.g., `GC-19`) are **never** booked as deductible business expense.

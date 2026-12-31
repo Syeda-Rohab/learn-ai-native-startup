@@ -13,7 +13,7 @@ ksor:
   audience: [internal]
 ---
 
-**Status:** `draft: verify against https://www.fbr.gov.pk/fbr-income-tax-ordinance-2001/131153` *(operational judgment)*
+**Status:** `draft: verify against https://www.fbr.gov.pk/Categ/Income-Tax-Ordinance/326` *(operational judgment)*
 
 Never guess `COGS` or another expense code for a vague/mixed vendor debit lacking an itemized receipt. Escalate straight to `Needs Human Review` and request the receipt.
 
