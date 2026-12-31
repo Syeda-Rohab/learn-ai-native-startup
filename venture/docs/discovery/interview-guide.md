@@ -91,26 +91,27 @@
 
 ---
 
-## Part 6 — Founder Human Rehearsal Checklist *(Recommended Before Step 12 — `0/12` Human Checkboxes Verified)*
+## Part 6 — Founder Human Rehearsal Checklist *(Recommended Before Step 12 — `3/12` Founder-Confirmed · `9/12` Pending)*
 
-*Important distinction: This checklist is a **recommended pre-Step-12 practice aid** created from Step 11 prompt 5 — it is **NOT** a mandatory line item in the official Step 11 **Submission checklist** (all 10 mandatory items before the tag are verified). Do **NOT** check off any box below until independently performed.*
+*Important distinction: This checklist is a **recommended pre-Step-12 practice aid** created from Step 11 prompt 5 — it is **NOT** a mandatory line item in the official Step 11 **Submission checklist** (all 10/10 mandatory items before the tag are verified). Checked `[x]` items below are **founder-confirmed (`2027-01-01`), not independently observed**.*
 
-> **Founder-reported `AI-assisted fictional practice` (`2027-01-01`, external ChatGPT — NOT a human rehearsal or real customer interview):** The founder completed **`Q1`–`Q11` AI-assisted practice** focusing on **neutral questioning**, **understanding the seller's real problems**, **avoiding premature product pitches**, and **exploring root causes**. *(External transcript is not stored in this repo; all physical/human-rehearsal actions below — consent read-aloud `<45s`, blank scratchpad, 20-min timer, and live human rehearsal — remain **`NOT VERIFIED / PENDING`**.)*
+> **Founder-confirmed `AI-assisted fictional practice` (`2027-01-01`, `15 min` in ChatGPT — NOT a human rehearsal or real customer interview):** Read `consent.md` aloud (~1 min, neutral tone), opened a blank Notepad scratchpad, completed **15 minutes** of rehearsal (`Q1`–`Q11` AI-assisted practice covering neutral questioning, understanding real problems, avoiding premature pitches, and exploring root causes). **No 20-minute timer used/confirmed.**
 
 ### Before You Start (2 minutes)
-- [ ] Read **consent script** (`consent.md`) aloud once so it takes under 45 seconds. — *`NOT VERIFIED / PENDING`*
-- [ ] Open a blank scratchpad **outside** `discovery-tracker.csv` (never log rehearsals in the tracker). — *`NOT VERIFIED / PENDING`*
-- [ ] Set a **20-minute timer** (round 1 test: keep `Q1`–`Q7` must-ask, `Q8`–`Q9` brief/optional). — *`NOT VERIFIED / PENDING`*
+- [ ] Read **consent script** (`consent.md`) aloud once so it takes under 45 seconds. — *`PARTIAL / NOT <45s` (founder-confirmed read aloud in own voice, neutral tone, **~1 minute** — does not meet `<45s` target)*
+- [x] Open a blank scratchpad **outside** `discovery-tracker.csv` (never log rehearsals in the tracker). — *`FOUNDER-CONFIRMED (2027-01-01)` (separate blank Notepad scratchpad opened; not independently observed)*
+- [ ] Set a **20-minute timer** (round 1 test: keep `Q1`–`Q7` must-ask, `Q8`–`Q9` brief/optional). — *`NOT USED / PENDING` (no 20-minute timer confirmed; actual rehearsal length was **15 minutes**)*
 
 ### During the Rehearsal (12 minutes — Ask in Your Own Voice, No Pitch!)
+*(Overall `Q1`–`Q11` completed as **AI-assisted fictional practice** in ChatGPT on `2027-01-01`; individual sub-checks below stay `[ ]` because this was AI-assisted, not an independently observed human peer rehearsal.)*
 - [ ] Screen with `Warm-Up 1` & `Warm-Up 2` (record order-volume band: `<30` / `30–49` / `50–500` / `501–1,500` / `>1,500`). — *`NOT VERIFIED / PENDING`*
-- [ ] Ask `Q1` using **"payout"** (not "settlement") — if they say *"just bank SMS"*, test **Probe 3**. — *`NOT VERIFIED / PENDING`*
-- [ ] Ask `Q2` and **separate** DM-order entry time from payout/profit checking time. — *`NOT VERIFIED / PENDING`*
-- [ ] Ask `Q3` and check **whether they got the money back** (*unrecovered loss* vs. *temporary cashflow delay*). — *`NOT VERIFIED / PENDING`*
-- [ ] Ask `Q4` ("real profit"), `Q5` (60-day Excel/CSV **per courier**), `Q6` (past sharing + fallback labelled *stated-only*), and `Q7` (monthly vs. one-time PKR spend). — *`NOT VERIFIED / PENDING`*
-- [ ] Ask `Q8` **without naming tools first**; keep `Q9` light/optional before `Q10` and `Q11`. — *`NOT VERIFIED / PENDING`*
-- [ ] If they say *"mostly fine"* or *"I'd definitely use it"*, fire **Probe 1** or **Probe 2** without pitching. — *`NOT VERIFIED / PENDING`*
+- [ ] Ask `Q1` using **"payout"** (not "settlement") — if they say *"just bank SMS"*, test **Probe 3**. — *`NOT VERIFIED / PENDING` (overall `Q1` AI practice done)*
+- [ ] Ask `Q2` and **separate** DM-order entry time from payout/profit checking time. — *`NOT VERIFIED / PENDING` (overall `Q2` AI practice done)*
+- [ ] Ask `Q3` and check **whether they got the money back** (*unrecovered loss* vs. *temporary cashflow delay*). — *`NOT VERIFIED / PENDING` (overall `Q3` AI practice done)*
+- [ ] Ask `Q4` ("real profit"), `Q5` (60-day Excel/CSV **per courier**), `Q6` (past sharing + fallback labelled *stated-only*), and `Q7` (monthly vs. one-time PKR spend). — *`NOT VERIFIED / PENDING` (overall `Q4`–`Q7` AI practice done)*
+- [ ] Ask `Q8` **without naming tools first**; keep `Q9` light/optional before `Q10` and `Q11`. — *`NOT VERIFIED / PENDING` (overall `Q8`–`Q11` AI practice done)*
+- [ ] If they say *"mostly fine"* or *"I'd definitely use it"*, fire **Probe 1** or **Probe 2** without pitching. — *`NOT VERIFIED / PENDING` (general no-pitch practice confirmed)*
 
 ### After the Rehearsal (2 minutes)
-- [ ] Note any question where you accidentally pitched, asked about the future, or sounded judgemental. — *`NOT VERIFIED / PENDING`*
-- [ ] Record date completed, format (human peer vs. live AI prompt-5 session), and 1–2 takeaways in `step-11-plan-customer-discovery/NOTES.md`. — *`NOT VERIFIED / PENDING`*
+- [x] Note any question where you accidentally pitched, asked about the future, or sounded judgemental. — *`FOUNDER-CONFIRMED (2027-01-01)` (founder confirmed focus on avoiding blaming/judgemental questions and premature pitching; not independently observed)*
+- [x] Record date completed, format, and 1–2 takeaways in `step-11-plan-customer-discovery/NOTES.md`. — *`FOUNDER-CONFIRMED (2027-01-01)` (`2027-01-01`, `AI-assisted fictional practice` `15 min`, 2 genuine takeaways logged in `NOTES.md`)*
