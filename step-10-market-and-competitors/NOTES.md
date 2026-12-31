@@ -31,9 +31,9 @@
 ___ *(founder to write in her own words)*
 
 ## Practice questions
-*Official Step 10 README has **12 practice questions** (note: checklist says "ten" as a minor README typo; answer all 12 before opening the Answers dropdown). Not filled by AI.*
-- **Practice:** ___ / 12 *(founder to complete honestly)*
-- **Missed:** ___
+*Official Step 10 README has **12 practice questions** (note: checklist says "ten" as a minor README typo; answered all 12 before viewing answers).*
+Practice: 10 of 12 (1 D, 2 B, 3 A, 4 A D, 5 A, 6 B, 7 C, 8 B, 9 A, 10 C, 11 B, 12 C)
+Missed: 4 (Domain 2, 2.3, re-read Key concepts), 11 (Domain 2, 2.3, re-read What you will build)
 
 ## Reflection *(founder to write 3 lines in her own words)*
 - **What I learned:** ___
