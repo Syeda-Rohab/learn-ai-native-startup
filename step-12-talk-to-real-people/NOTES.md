@@ -7,7 +7,7 @@ Done when: Real anonymized interviews (`INT-01.md`–`INT-10.md`, or `>=5` floor
 ## What was prepared (autonomous `$0` sprint, `2027-01-01`)
 - Created anonymized debrief template [TEMPLATE-INT-NN.md](../venture/evidence/interviews/TEMPLATE-INT-NN.md) aligned with approved Step 9 Section 5 columns (separate `30d/60d/90d/6mo` windows, unrecovered loss vs. temporary delay, `RA-2` strong vs. stated-only, cohort bands).
 - Created [synthesis-1-template.md](../venture/evidence/interviews/synthesis-1-template.md) (`INT-01`–`INT-05`) and [synthesis-2-template.md](../venture/evidence/interviews/synthesis-2-template.md) (`INT-06`–`INT-10` + signals-vs-compliments table).
-- Created [README.md](../venture/evidence/interviews/README.md) with pre-outreach & privacy-safe workflow checklist and [outreach-plan.md](../venture/evidence/interviews/outreach-plan.md) (20-slot anonymous outreach wave plan & completion tracker).
+- Created [README.md](../venture/evidence/interviews/README.md) with pre-outreach & privacy-safe workflow checklist, [outreach-plan.md](../venture/evidence/interviews/outreach-plan.md) (20-slot anonymous outreach wave plan & completion tracker), and [trusted-adult-recruitment-kit.md](../venture/evidence/interviews/trusted-adult-recruitment-kit.md) (safe double-opt-in referral messages in English + Roman Urdu for recruiting with a trusted adult, since founder currently has `0` known clothing-seller contacts).
 - Verified `venture/evidence/discovery-tracker.csv` remains **empty (`0` data rows, `0` PII columns)**.
 
 ## Still pending (real-world founder work — cannot be fabricated)
