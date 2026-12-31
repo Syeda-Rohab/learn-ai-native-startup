@@ -10,6 +10,7 @@ Done when: `venture/toolkit/cost-model/` has `SPEC.md`, `model.ts`, and passing 
 - Reused live **measured** token counts from Step 6 (`cf-tuning-results-v2.json` `gpt-oss-120b`), dated rate cards (`2026-12-23` Anthropic ref, `2026-12-24` CF Workers AI), and Step 2 `trace.json` (`recorded_fixture_not_live`) strictly as a **`guessed`** narrative baseline (NOT a live measurement).
 - Wrote [first-price.md](../venture/docs/first-price.md): 3 rate cards, 4 PKR pricing tiers (`3k`/`5k`/`10k`/`15k`), junior (`$5/hr`) vs. CA (`$15/hr` — shows **`-3.8%` loss at `PKR 3,000/mo`**!), junior & CA break-even formula, and half/double sensitivity proving **human review swings contribution approximately `317×` more than AI tokens**.
 - Added [review-timing-template.csv](../venture/toolkit/cost-model/review-timing-template.csv) (0 rows, zero PII — to measure real pilot review minutes) and [pricing-negotiation-prep.md](../venture/docs/pricing-negotiation-prep.md) (4 buyer objections, prompt-5 script, blank decision-log row).
+- Re-audited `first-price.md` directly against `model.ts` (`2027-01-01`) and added **Section 5** (exact break-even review ceilings across all 4 tiers — e.g., `72.3 min` CA max at `PKR 5,000/mo`, **`-24.4%` loss at `90 min` CA review**) and **Section 6** (5-item outcome-contract draft mapping).
 
 ## Still pending (external evidence & founder work)
 - Real Step 12 interview quotes (`quoted` buyer spend today — currently **`unknown`**).

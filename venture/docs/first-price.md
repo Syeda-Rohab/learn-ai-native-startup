@@ -64,4 +64,36 @@
 
 ### Next Question to Test in Step 12 & Pilot
 1. **Buyer spend (`Q7`, verbatim from `interview-guide.md`):** *"In the last six months, have you paid anyone — a munshi, freelancer, accountant, or app — to track your orders, courier payouts, or accounts? Roughly how much did you pay, and why did you keep or stop using them?"*
-2. **Real review time (first 3 pilots):** Time every minute a human spends checking flagged lines (`GC-16`–`GC-20`-style items) and replace `45 min` (`guessed`) with **`measured`**.
+2. **Real review time (first 3 pilots):** Time every minute a human spends checking flagged lines (`GC-16`–`GC-20`-style items) and replace `45 min` (`guessed`) with **`measured`** in [`review-timing-template.csv`](../toolkit/cost-model/review-timing-template.csv).
+
+---
+
+## 5. Break-Even Review Ceiling & CA Downside Stress Test (`CF 120B`, `PKR 276 = $1`)
+
+*Derived purely from [`model.ts`](../toolkit/cost-model/model.ts) — zero new market assumptions.*
+
+| Price per Closed Month | Max Break-Even Review Min (Junior `$5/hr`) | Max Break-Even Review Min (CA `$15/hr`) | Note |
+| --- | --- | --- | --- |
+| **`PKR 3,000 / mo`** | `130.1 min` | **`43.4 min`** | Already **below** the `45 min` guess at `$15/hr` CA rate |
+| **`PKR 5,000 / mo`** | `217.0 min` | **`72.3 min`** *(`71.9 min` on Sonnet ref)* | Hard ceiling to avoid loss with CA review |
+| **`PKR 10,000 / mo`** | `434.4 min` | `144.8 min` | Large buffer for complex multi-courier accounts |
+| **`PKR 15,000 / mo`** | `651.8 min` | `217.3 min` | Buffer even for full close + tax pack review |
+
+- **CA downside check at `PKR 5,000/mo` (`$15/hr` reviewer, `CF 120B`):**
+  - At `0.5×` (`22.5 min`): **`+$12.4591` (`+PKR 3,438.71`, `68.8%` margin)**
+  - At `1×` (`45 min`): **`+$6.8341` (`+PKR 1,886.21`, `37.7%` margin)**
+  - At `2×` (`90 min`): **`-$4.4159` (`-PKR 1,218.79`, `-24.4%` LOSS)** — `0.5× ↔ 2×` swing = **`$16.8750`**
+
+---
+
+## 6. Outcome Contract Draft Mapping *(Step 13 — Pending Real Evidence & CA Review)*
+
+*Per the academy's [outcome contract](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/#the-outcome-contract), these five items must be pinned down before charging:*
+
+| Outcome Contract Item | Current Draft Status | What Remains Pending |
+| --- | --- | --- |
+| **1. Defined result** | One closed calendar month of COD reconciliation, returned/cancelled tracking, missing-payment flags, and net-profit report (`50–500` orders/mo) | Confirm exact scope boundaries with real sellers (Step 12) |
+| **2. How it is accepted** | Integer-paisa reconciliation variance = `0.00` on matched rows; flagged items clearly listed for owner answer | Agree customer sign-off rule in first paid pilot |
+| **3. Evidence** | Reconciled ledger + source courier/bank references + audit trail (no silent guesses) | Replace synthetic fixtures with consented pilot runs |
+| **4. Who answers for mistakes** | Human reviewer + founder escalation (qualified CA sign-off required before customer reliance) | Qualified Pakistani CA review-contract signature (`UNSIGNED` in Step 8) |
+| **5. Margin** | Paper Contribution I = `79.1%` (junior `$5/hr`) / `37.7%` (CA `$15/hr`) at `PKR 5,000/mo` (`45 min` **`guessed`**) | Replace **`unknown`** buyer spend (`INT-NN`) and **`guessed`** `45 min` (`measured` in pilot) |
