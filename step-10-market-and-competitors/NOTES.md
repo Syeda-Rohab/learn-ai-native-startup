@@ -4,7 +4,7 @@
 
 - **Route:** On my own (solo founder, strict `$0` budget)
 - **Hours:** 30 minutes
-- **Source link check status:** Original `30`-URL audit preserved in `market.md` Section 7 (`21` OK/Redirect, `5` × `404`, `3` × Timeout/HTML, `1` × CAPTCHA). Replacement pass (Section 7b, `2026-12-31`) resolved **5 of 6** (`DigiKhata` Play/App Store, `Rupin` Play, `PBS` dashboard + `12.07 MB` PDF, `SBP` FY25/FY26 genuine PDFs). Final pass (Section 7c, `2027-01-01`) resolved **2 more**: `ecom.leopardscourier.com/` (`HTTP 200`, API behind login) and `datareportal.com/reports/digital-2026-pakistan` (`HTTP 200`, **`79.9M`** social media identities Oct 2025 — corrected unverified `~94.1M` claim). **Final live-verified count: `28` of `30`. Only `2` remain honestly unverified:** CreditBook Play Store (`NOT FOUND` — no link on `creditbook.pk`) and QuickBooks reviews (`403` bot checks on Trustpilot/Capterra/G2 — never bypassed).
+- **Source link check status:** **ALL active cited sources live-verified `HTTP 200` / genuine `application/pdf` (`2027-01-01`).** Original 30-URL audit and replacement passes are preserved transparently in `market.md` Sections 7–7d. In the final closure pass (Section 7d): unsupported CreditBook Play Store URL (`com.creditbook.app`, zero app-store links on `/`, `/about`, `/for-entrepreneurs`) was **removed** (keeping verified `creditbook.pk`), and bot-blocked Trustpilot/Capterra/G2/BBB (`403`, never bypassed) were **replaced** with 3 live-verified `HTTP 200` QuickBooks review sources (Apple App Store `4.7/5 / 287K`, Google Play `92.3K reviews`, PCMag `4.5/5` updated Nov 2026) with **zero reviewer names copied**.
 
 ## What I did
 - Mapped **competitors in 4 tiers**:
