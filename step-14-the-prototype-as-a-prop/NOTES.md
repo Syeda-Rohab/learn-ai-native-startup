@@ -14,8 +14,12 @@ Done when: `solution-concept.md` names the single core interaction (plus a v2 up
   - `README.md` (10-second run guide + synthetic-only warning).
 - Created [prototype-sessions.md](../venture/evidence/prototype-sessions.md) (5-session script + empty anonymized `P1`–`P5` templates) and [prototype-predictions-template.md](../venture/evidence/prototype-predictions-template.md) (pre-session prediction table to fill before `P1`–`P5`).
 
-## Pre-session predictions *(founder to fill BEFORE running P1–P5)*
-- ___
+## Pre-session predictions *(founder-recorded `2027-01-01`, BEFORE running P1–P5; `0/5` real sessions yet)*
+1. Completion under 2 minutes without help: Not sure.
+2. Phrase most likely to cause confusion: Unrecovered return/RTO fee.
+3. Missing action/feature sellers may try: No informed prediction — I do not have enough knowledge to predict this.
+4. `PKR 18,500` school fee transfer: Mixed / unsure.
+5. Draft net profit warning: I predict sellers will understand the "Before review" warning.
 
 ## Still pending (real-world founder work)
 - Run **5 real consented sessions** (`P1`–`P5`) using `venture/prototype/index.html` + `consent.md`.
