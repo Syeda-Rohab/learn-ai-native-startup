@@ -91,24 +91,24 @@
 
 ---
 
-## Part 6 — Founder Human Rehearsal Checklist *(Ready to Run — Still PENDING)*
+## Part 6 — Founder Human Rehearsal Checklist *(Recommended Before Step 12 — `0/12` `NOT VERIFIED / PENDING`)*
 
-*Use this 15-minute checklist to complete Step 11 prompt 5 yourself (either with a friend/peer playing a busy clothing seller, or pasting Step 11 prompt 5 into a fresh AI session and **asking the questions yourself**). **Do NOT check these off until you actually run it.***
+*Important distinction: This checklist is a **recommended pre-Step-12 practice aid** created from Step 11 prompt 5 — it is **NOT** a mandatory line item in the official Step 11 **Submission checklist** (all 10 mandatory items before the tag are verified). Do **NOT** check off any box below until independently performed. AI simulations and inaccessible external ChatGPT sessions are **NOT** counted as human rehearsal.*
 
 ### Before You Start (2 minutes)
-- [ ] Read **consent script** (`consent.md`) aloud once so it takes under 45 seconds.
-- [ ] Open a blank scratchpad **outside** `discovery-tracker.csv` (never log rehearsals in the tracker).
-- [ ] Set a **20-minute timer** (round 1 test: keep `Q1`–`Q7` must-ask, `Q8`–`Q9` brief/optional).
+- [ ] Read **consent script** (`consent.md`) aloud once so it takes under 45 seconds. — *`NOT VERIFIED / PENDING`*
+- [ ] Open a blank scratchpad **outside** `discovery-tracker.csv` (never log rehearsals in the tracker). — *`NOT VERIFIED / PENDING`*
+- [ ] Set a **20-minute timer** (round 1 test: keep `Q1`–`Q7` must-ask, `Q8`–`Q9` brief/optional). — *`NOT VERIFIED / PENDING`*
 
 ### During the Rehearsal (12 minutes — Ask in Your Own Voice, No Pitch!)
-- [ ] Screen with `Warm-Up 1` & `Warm-Up 2` (record order-volume band: `<30` / `30–49` / `50–500` / `501–1,500` / `>1,500`).
-- [ ] Ask `Q1` using **"payout"** (not "settlement") — if they say *"just bank SMS"*, test **Probe 3**.
-- [ ] Ask `Q2` and **separate** DM-order entry time from payout/profit checking time.
-- [ ] Ask `Q3` and check **whether they got the money back** (*unrecovered loss* vs. *temporary cashflow delay*).
-- [ ] Ask `Q4` ("real profit"), `Q5` (60-day Excel/CSV **per courier**), `Q6` (past sharing + fallback labelled *stated-only*), and `Q7` (monthly vs. one-time PKR spend).
-- [ ] Ask `Q8` **without naming tools first**; keep `Q9` light/optional before `Q10` and `Q11`.
-- [ ] If they say *"mostly fine"* or *"I'd definitely use it"*, fire **Probe 1** or **Probe 2** without pitching.
+- [ ] Screen with `Warm-Up 1` & `Warm-Up 2` (record order-volume band: `<30` / `30–49` / `50–500` / `501–1,500` / `>1,500`). — *`NOT VERIFIED / PENDING`*
+- [ ] Ask `Q1` using **"payout"** (not "settlement") — if they say *"just bank SMS"*, test **Probe 3**. — *`NOT VERIFIED / PENDING`*
+- [ ] Ask `Q2` and **separate** DM-order entry time from payout/profit checking time. — *`NOT VERIFIED / PENDING`*
+- [ ] Ask `Q3` and check **whether they got the money back** (*unrecovered loss* vs. *temporary cashflow delay*). — *`NOT VERIFIED / PENDING`*
+- [ ] Ask `Q4` ("real profit"), `Q5` (60-day Excel/CSV **per courier**), `Q6` (past sharing + fallback labelled *stated-only*), and `Q7` (monthly vs. one-time PKR spend). — *`NOT VERIFIED / PENDING`*
+- [ ] Ask `Q8` **without naming tools first**; keep `Q9` light/optional before `Q10` and `Q11`. — *`NOT VERIFIED / PENDING`*
+- [ ] If they say *"mostly fine"* or *"I'd definitely use it"*, fire **Probe 1** or **Probe 2** without pitching. — *`NOT VERIFIED / PENDING`*
 
 ### After the Rehearsal (2 minutes)
-- [ ] Note any question where you accidentally pitched, asked about the future, or sounded judgemental.
-- [ ] Confirm with the founder in `step-11-plan-customer-discovery/NOTES.md`: date completed, format (human peer vs. live AI prompt-5 session), and 1–2 takeaways. *(Only then tag `step-11-done`!)*
+- [ ] Note any question where you accidentally pitched, asked about the future, or sounded judgemental. — *`NOT VERIFIED / PENDING`*
+- [ ] Record date completed, format (human peer vs. live AI prompt-5 session), and 1–2 takeaways in `step-11-plan-customer-discovery/NOTES.md`. — *`NOT VERIFIED / PENDING`*
