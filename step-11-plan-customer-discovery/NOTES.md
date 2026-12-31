@@ -5,7 +5,11 @@
 - **Route:** On my own (solo founder, strict `$0` budget)
 - **Hours:** 45 minutes
 - **Real interviews / bookings / outreach list status:** **NOT YET HAPPENED (0 sent, 0 booked, 0 interviewed).** Outreach list with real names/handles must stay **outside this Git repository** once Step 12 starts.
-- **Interview rehearsal status:** **AI simulation completed `2026-12-31`** (documented in [rehearsal-simulation.md](../venture/docs/discovery/rehearsal-simulation.md) — **strictly labelled AI simulation, NOT real customer evidence, 0 rows added to `discovery-tracker.csv`**; all **8 wording tweaks approved by founder and applied to `interview-guide.md` v2.1 on `2027-01-01`**). **Real human rehearsal/interviews still pending.**
+- **Rehearsal & evidence categories *(kept strictly separate)*:**
+  - **AI mock interview simulations (`rehearsal-simulation.md`):** **Verified in repo** — Simulation #1 (`2026-12-31`, guide v2) & Simulation #2 (`2027-01-01`, guide v2.1); **strictly fictional AI simulations, NOT real evidence, `0` rows added to `discovery-tracker.csv`**. All 8 founder-approved wording tweaks applied to `interview-guide.md` v2.1.
+  - **ChatGPT-assisted founder practice *(external session reported by founder)*:** **NOT independently verified in this repo** — this environment has no access to external ChatGPT chats and no transcript is stored here. Not counted as verified human rehearsal or real customer evidence.
+  - **Independently verified human rehearsal (`interview-guide.md` Part 6):** **PENDING** (0 of 12 Part 6 checkboxes checked; no recorded date/format/takeaways in repo).
+  - **Actual real-customer interviews (Step 12):** **0 sent, 0 booked, 0 interviewed** (`discovery-tracker.csv` has `0` data rows).
 
 ## What I did
 - Created [target-profile.md](../venture/docs/discovery/target-profile.md): two prioritized personas (Persona 1: solo/micro-brand Pakistani online clothing COD owners, 50–500 orders/mo — reach 8–10 first; Persona 2: part-time bookkeepers/small CAs serving e-commerce — reach 2–4 second), Pakistani online & in-person gathering places, screening questions, and explicit exclusion list to avoid false positives. Zero real names or companies.
