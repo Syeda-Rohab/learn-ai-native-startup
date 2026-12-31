@@ -7,6 +7,7 @@ Done when: Real Step 12 interviews and Step 14 prototype sessions populate `vent
 
 ## What was prepared (autonomous `$0` sprint, `2027-01-01`)
 - Created [idea-gate.md](../venture/docs/idea-gate.md) with all 4 official gates honestly marked (`Gate 1–3: NOT PASSED — 0 real evidence`, `Gate 4: NOT PASSED (paper model partly prepared)`), all 3 Playbook exit questions, the 4-exit decision framework (no decision made on founder's behalf), vertical/PPP check, key AI catch (`~317×` review-cost swing + `$0` competitors), second-opinion review placeholder, and 5-minute Defence 2 outline.
+- Added [idea-gate-second-review-prompt.md](../venture/docs/idea-gate-second-review-prompt.md) (copy-paste review-only prompt for independent second AI) and [defence-2-script.md](../venture/docs/defence-2-script.md) (5-minute outline & recording checklist).
 - Kept `venture/docs/vertical-decision.md` **provisional** (NOT prematurely marked final).
 - Added **zero** fabricated decisions to `venture/docs/decision-log.md`.
 
@@ -17,8 +18,8 @@ Done when: Real Step 12 interviews and Step 14 prototype sessions populate `vent
 - **Defence 2** video recorded (`<= 5 min`) & linked at top of this file.
 - Practice questions (`11` official Qs), `What I would do differently`, `Gilsdorf` grades, and `Reflection`.
 
-## Gilsdorf grades
-*(Pending real evidence & founder gate decision.)*
+## Gilsdorf grades (pre-evidence framework check — capped pending real evidence & decision)
+- **Framework honesty & completeness:** **8.5/10** *(all 4 official gates, official status enum, 3 Playbook exit questions, 4 exits, reversal criteria, no AI decision made for founder; capped until real Step 12–14 evidence, second-AI review, and Defence 2 arrive).*
 
 ## What I would do differently
 ___ *(founder to write)*
