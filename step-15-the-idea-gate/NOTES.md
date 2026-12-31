@@ -1,0 +1,33 @@
+Done when: Real Step 12 interviews and Step 14 prototype sessions populate `venture/docs/idea-gate.md` across all 4 gates, the founder makes and logs the honest exit decision (`proceed` / `pivot` / `service-first` / `park`) with reversal criteria, `vertical-decision.md` is finalized, a second AI reviews the completed gate memo, and Defence 2 is recorded and linked at the top of this file.
+
+- **Defence 2 link:** ___ *(pending — do NOT record before real Step 12–14 evidence exists)*
+- **Route:** On my own (solo founder, strict `$0` budget)
+- **Hours:** ___ *(founder to fill honestly)*
+- **Current status:** **PRE-EVIDENCE PREPARATION ONLY — GATE DECISION STRICTLY `PENDING`.** *NOT eligible for `step-15-done` (prerequisites Step 12 & Step 14 have 0 real sessions).*
+
+## What was prepared (autonomous `$0` sprint, `2027-01-01`)
+- Created [idea-gate.md](../venture/docs/idea-gate.md) with all 4 official gates honestly marked (`Gate 1–3: NOT PASSED — 0 real evidence`, `Gate 4: NOT PASSED (paper model partly prepared)`), all 3 Playbook exit questions, the 4-exit decision framework (no decision made on founder's behalf), vertical/PPP check, key AI catch (`~317×` review-cost swing + `$0` competitors), second-opinion review placeholder, and 5-minute Defence 2 outline.
+- Kept `venture/docs/vertical-decision.md` **provisional** (NOT prematurely marked final).
+- Added **zero** fabricated decisions to `venture/docs/decision-log.md`.
+
+## Still pending (cannot be automated or fabricated)
+- Real Step 12 interviews (`INT-01`–`INT-10`, syntheses) + Step 13 `quoted` spend / `measured` review time + Step 14 `P1`–`P5` real sessions.
+- Founder's own Idea-gate exit decision & `decision-log.md` row + finalizing `vertical-decision.md`.
+- Independent second-AI review of the **evidence-filled** `idea-gate.md`.
+- **Defence 2** video recorded (`<= 5 min`) & linked at top of this file.
+- Practice questions (`11` official Qs), `What I would do differently`, `Gilsdorf` grades, and `Reflection`.
+
+## Gilsdorf grades
+*(Pending real evidence & founder gate decision.)*
+
+## What I would do differently
+___ *(founder to write)*
+
+## Practice questions
+Practice: ___ / 11 *(11 official questions in `step-15-the-idea-gate/README.md`)*
+Missed: ___
+
+## Reflection
+- What I learned: ___
+- What was hard, and how I got past it: ___
+- What I will learn next on my own: ___
