@@ -23,8 +23,8 @@ Done when: Real anonymized interviews (`INT-01.md`–`INT-10.md`, or `>=5` floor
 ___ *(founder to write after real interviews)*
 
 ## Practice questions
-Practice: ___ / 10 *(founder to complete honestly — 10 official questions in `step-12-talk-to-real-people/README.md`)*
-Missed: ___
+Practice: 9 of 10 (1 C, 2 B, 3 A D, 4 C, 5 A, 6 B, 7 D, 8 A, 9 B, 10 B)
+Missed: 10 (Domain 2, 2.4, re-read Key concepts)
 
 ## Reflection
 - What I learned: ___
