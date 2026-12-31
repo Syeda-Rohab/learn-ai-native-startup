@@ -17,7 +17,7 @@ Done when: Real Step 12 interviews and Step 14 prototype sessions populate `vent
 - Founder's own Idea-gate exit decision & `decision-log.md` row + finalizing `vertical-decision.md`.
 - Independent second-AI review of the **evidence-filled** `idea-gate.md`.
 - **Defence 2** video recorded (`<= 5 min`) & linked at top of this file.
-- Practice questions (`11` official Qs), `What I would do differently`, `Gilsdorf` grades, and `Reflection`.
+- `What I would do differently`, `Gilsdorf` grades, and `Reflection`. *(Official practice questions verified: `7 of 11` below.)*
 
 ## Gilsdorf grades (pre-evidence framework check — capped pending real evidence & decision)
 - **Framework honesty & completeness:** **8.5/10** *(all 4 official gates, official status enum, 3 Playbook exit questions, 4 exits, reversal criteria, no AI decision made for founder; capped until real Step 12–14 evidence, second-AI review, and Defence 2 arrive).*
@@ -26,8 +26,8 @@ Done when: Real Step 12 interviews and Step 14 prototype sessions populate `vent
 ___ *(founder to write)*
 
 ## Practice questions
-Practice: ___ / 11 *(11 official questions in `step-15-the-idea-gate/README.md`)*
-Missed: ___
+Practice: 7 of 11 (1 C, 2 B, 3 B, 4 A B, 5 A, 6 D, 7 B, 8 A, 9 A, 10 B, 11 B)
+Missed: 2 (Domain 2, 2.5, re-read Key concepts), 4 (Domain 2, 2.5, re-read Key concepts), 9 (Domain 2, 2.5, re-read Key concepts), 10 (Domain 2, 2.5, re-read Key concepts)
 
 ## Reflection
 - What I learned: ___
