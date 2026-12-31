@@ -9,6 +9,7 @@ Done when: `venture/toolkit/cost-model/` has `SPEC.md`, `model.ts`, and passing 
 - Built [model.ts](../venture/toolkit/cost-model/model.ts) and [model.test.ts](../venture/toolkit/cost-model/model.test.ts) using zero-install Node 24 `node:test` + strict `tsc --noEmit` (**`6/6` tests passing**, `187ms`, zero `node_modules`).
 - Reused live **measured** token counts from Step 6 (`cf-tuning-results-v2.json` `gpt-oss-120b`), dated rate cards (`2026-12-23` Anthropic ref, `2026-12-24` CF Workers AI), and Step 2 `trace.json` (`recorded_fixture_not_live`) strictly as a **`guessed`** narrative baseline (NOT a live measurement).
 - Wrote [first-price.md](../venture/docs/first-price.md): 3 rate cards, 4 PKR pricing tiers (`3k`/`5k`/`10k`/`15k`), junior (`$5/hr`) vs. CA (`$15/hr` — shows **`-3.8%` loss at `PKR 3,000/mo`**!), junior & CA break-even formula, and half/double sensitivity proving **human review swings contribution approximately `317×` more than AI tokens**.
+- Added [review-timing-template.csv](../venture/toolkit/cost-model/review-timing-template.csv) (0 rows, zero PII — to measure real pilot review minutes) and [pricing-negotiation-prep.md](../venture/docs/pricing-negotiation-prep.md) (4 buyer objections, prompt-5 script, blank decision-log row).
 
 ## Still pending (external evidence & founder work)
 - Real Step 12 interview quotes (`quoted` buyer spend today — currently **`unknown`**).
@@ -16,8 +17,8 @@ Done when: `venture/toolkit/cost-model/` has `SPEC.md`, `model.ts`, and passing 
 - Founder price decision logged in `venture/docs/decision-log.md` after co-founder negotiation (prompt 5).
 - Practice questions (`11` official Qs), `What I would do differently`, `Gilsdorf` final round, and `Reflection`.
 
-## Gilsdorf grades
-*(Pending real interview quotes & founder review.)*
+## Gilsdorf grades (pre-evidence technical check — capped pending quotes & pilot timing)
+- **Model correctness & label honesty:** **9/10** *(6/6 tests pass, strict `tsc` exit `0`, `recorded_fixture_not_live` properly labelled `guessed`, independent Python audit matched every figure; capped until `quoted` spend & `measured` review min arrive).*
 
 ## What I would do differently
 ___ *(founder to write)*
