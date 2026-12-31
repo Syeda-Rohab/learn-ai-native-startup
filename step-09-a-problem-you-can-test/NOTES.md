@@ -1,7 +1,7 @@
 Done when: `venture/docs/problem.md` states Ledger Desk's sharpened testable problem hypothesis (v1→v4 history), cleanly separates facts/assumptions/unknowns, names the three riskiest assumptions with past-tense Step 12 tests and pre-committed kill criteria, records the devil's-advocate case against and what changed, logs Step 9 in `venture/docs/decision-log.md`, passes `work-checker`, and honestly leaves human-only inputs (`Hours`, 10 practice questions, `What I would do differently`, 3 `Reflection` lines) blank for founder input.
 
 Route: On my own
-Hours: ___
+Hours: 45 minutes
 
 # Step 09: A Problem You Can Test — NOTES
 
@@ -30,7 +30,7 @@ Hours: ___
 
 ## What I would do differently
 
-*(Pending founder input — write in your own words.)*
+Main shuru mein problem ko bohat broad rakh rahi thi. Agar dobara karti to pehle hi specific customer segment select karti aur assumptions ko evidence ke saath test karne ke criteria define karti.
 
 ## Practice questions
 
@@ -39,6 +39,6 @@ Missed: 1 (Domain 2, 2.3, re-read Key concepts), 4 (Domain 2, 2.3, re-read Key c
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+- What I learned: Sirf idea acha hona kaafi nahi; problem real honi chahiye.
+- What was hard, and how I got past it: Assumptions ko facts samajhne ke bajaye test karna zaroori hai.
+- What I will learn next on my own: Customer interviews se pehle success aur failure criteria define karne chahiye.
