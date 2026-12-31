@@ -13,7 +13,7 @@
   - Prop behaviour (`P1`–`P5`, DID vs. SAID): `[observations]`
 - **1:45–2:45 — Evidence AGAINST *(never soften!)*:**
   - Disconfirming interviews & free alternatives (`Sheets`, `ShipOps`/`Courierify` Shopify apps, `Zoho Books $0–$10/mo annual`).
-  - Margin risk: human review drives **`~317×`** more swing than AI tokens (`PKR 3,000/mo` with `$15/hr` CA = **`-3.8%` loss**).
+  - Margin risk: human review drives **`~317×`** more swing than AI tokens (`PKR 3,000/mo` with `$15/hr` CA = **`-3.8%` loss**, max `43.4 min`; `PKR 5,000/mo` CA max = **`72.3 min`**, `-24.4%` loss at `90 min`).
 - **2:45–3:30 — My Honest Decision & Reversal Trigger:**
   > *"Based on the evidence, my decision is **[Proceed / Service First / Pivot / Park]**, because `[reason]`. The specific evidence that would reverse this decision is `[trigger]`."*
 - **3:30–4:15 — Strongest Objection & My Answer:**
