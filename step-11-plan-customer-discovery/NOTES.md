@@ -26,9 +26,9 @@
 ___ *(founder to write in her own words)*
 
 ## Practice questions
-*Official Step 11 README has **10 practice questions** (Q4 says Choose two). Answer on your own before opening Answers. Not filled by AI.*
-- **Practice:** ___ / 10 *(founder to complete honestly)*
-- **Missed:** ___
+*Official Step 11 README has **10 practice questions** (Q4 says Choose two; answered all 10 before viewing answers).*
+Practice: 8 of 10 (1 A, 2 C, 3 B, 4 A D, 5 C, 6 B, 7 D, 8 A, 9 B, 10 D)
+Missed: 9 (Domain 2, 2.4, re-read Key concepts), 10 (Domain 2, 2.4, re-read Key concepts)
 
 ## Reflection *(founder to write 3 lines in her own words)*
 - **What I learned:** ___
